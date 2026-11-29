@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T08:01:15.039042+08:00",
-  "total": 8,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:01:35.478008+08:00",
+  "total": 6,
   "articles": [
     {
       "num": 1,
@@ -14,63 +14,45 @@
     },
     {
       "num": 2,
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "link": "https://www.qbitai.com/2026/11/513305.html",
-      "summary": "眼尖的小伙伴们突然发现，DeepSeek网页和App端的回复下方，悄咪咪地多了一个形似一摞硬币的小图标。结合前阵子DeepSeek给免费用户限额冲上热搜的事，不少小伙伴已经开始猜测，大肥鱼是不是已经在为收费做准备了？",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
+      "title": "Anthropic否认Claude被“训练来破坏工作”",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 3,
-      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-      "link": "https://www.qbitai.com/2026/11/513211.html",
-      "summary": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "link": "https://www.qbitai.com/2026/11/513555.html",
+      "summary": "这两天转投Gemini的有福了！",
       "source": "量子位",
       "lang": "zh",
-      "category": "🆕 新产品/工具"
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 4,
-      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-      "link": "https://www.qbitai.com/2026/11/513155.html",
-      "summary": "11月27日，腾讯混元发布最新一代3D大模型Hy3D 3.6。新版本面向专业3D创作，重点优化了高模和PBR材质贴图的生成能力。生成的几何表面整洁、结构清晰、高模刻画细腻，贴图质量也更高，可以为艺术家、建模师、技术美术和3D内容创作者提供高质量的3D资产。目前，Hy3D 3.6已经上线腾讯云Token Hub，对外提供API服务。腾讯AI创意智能体Miora、腾讯游戏旗下专业资产生成平台LAP、专业影视AI平台WorkRally等也已接入，用户可在这些产品中直接使用。",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "link": "https://www.qbitai.com/2026/11/513535.html",
+      "summary": "据悉，这款新模型不仅从头到尾靠8192张昇腾910C和昇思MindSpore训完，直接把国芯训国模的规模推到了千亿级。Xing4.1-Preview这次主打代码编程和长程复杂Agent任务，采用MoE（混合专家）架构，总参数达2850亿，单token激活170亿参数，支持百万token上下文。",
       "source": "量子位",
       "lang": "zh",
-      "category": "🆕 新产品/工具"
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 5,
-      "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-      "link": "https://www.qbitai.com/2026/11/513125.html",
-      "summary": "另一方面，GPT-6 Astra、Claude Fable 5.2这些新一代通用大模型来势汹汹。巨头跨界降维打击，很可能分走具身智能的一大块蛋糕。在11月24日的智源REAL物理AI开放日上，来自千寻智能、银河通用、星海图、星动纪元、西湖机器人、源策未来、智源研究院等头部公司和机构的创始人展开了一场深度圆桌讨论。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
+      "title": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争力。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 6,
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "link": "https://www.qbitai.com/2026/11/513227.html",
-      "summary": "地下停车场巡检两公里，哪怕每百米只偏半米，一路累积回到起点地图就错位十米；明明是同一根立柱却出现两次，后续定位导航全都乱套。接到第一个指令，机器人走遍整个办公室，终于找到了角落里的打印机。第二回，要找的打印机明明上一次路过时就见过，机器人却毫无印象，又一次从头找起。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 7,
-      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-      "link": "https://www.qbitai.com/2026/11/513194.html",
-      "summary": "11月26日，全球领先的AI营销科技公司钛动科技与腾讯云签署战略合作协议。根据协议，双方将围绕专业营销大模型、算力及云基础设施、MaaS服务、腾讯 WorkBuddy 智能体生态等领域深化协同，推动AI与云技术能力同全球品牌出海场景深度融合，为更多企业提供可复制、可规模化的业务增长能力。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 8,
-      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-      "link": "https://www.qbitai.com/2026/11/513163.html",
-      "summary": "但如果让20个AI Agents组成一支工程团队，不告诉它们具体该改哪一行代码，让它们自己寻找性能瓶颈、提出技术方案、设计实验，甚至互相审查代码呢？近日，AI初创公司TabbyML公布了一项颇有意思的工作。他们将一支由20个AI Agents组成的系统工程团队，投入到了一个真实的开源搜索引擎Quickwit中。",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "link": "https://www.qbitai.com/2026/11/513507.html",
+      "summary": "刚刚，xAI华人联创张国栋、戴自航携手另一位xAI联创Manuel Kroiss宣布创办新公司Epochal，仅用90天，就从零搭建出了一台互联网时光机——Time Portal。这台时光机一口气囊括了30年的互联网历史（1996年至2026年），追踪超7万亿个URL，收录超1万亿历史网页，最细时间粒度甚至达到了分钟级。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
