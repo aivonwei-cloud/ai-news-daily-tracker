@@ -1,58 +1,67 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T08:01:35.478008+08:00",
-  "total": 6,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:01:36.429782+08:00",
+  "total": 7,
   "articles": [
     {
       "num": 1,
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "link": "https://www.qbitai.com/2026/11/513352.html",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "link": "https://www.qbitai.com/2026/11/513721.html",
+      "summary": "11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "Anthropic否认Claude被“训练来破坏工作”",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+      "title": "Rocket是一家与Lovable和Replit竞争的印度公司，现已停业",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "Rocket 表示，在投资者取消原定的融资轮次后，公司仅剩几个月的运营资金。该公司得到了 Accel 和 Salesforce Ventures 的支持。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
+      "category": "💰 投融资事件"
     },
     {
       "num": 3,
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "link": "https://www.qbitai.com/2026/11/513555.html",
-      "summary": "这两天转投Gemini的有福了！",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "link": "https://www.qbitai.com/2026/11/513753.html",
+      "summary": "Manifold AI（流形空间）登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展： 在新一轮RoboDojo-Sim主榜评测中，WorldScape Policy 2.5-Preview以36.05分的宏观成功率分数位列第一，显著超越英伟达、OpenAI、Physical Intelligence等多家知名公司。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 4,
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "link": "https://www.qbitai.com/2026/11/513535.html",
-      "summary": "据悉，这款新模型不仅从头到尾靠8192张昇腾910C和昇思MindSpore训完，直接把国芯训国模的规模推到了千亿级。Xing4.1-Preview这次主打代码编程和长程复杂Agent任务，采用MoE（混合专家）架构，总参数达2850亿，单token激活170亿参数，支持百万token上下文。",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "link": "https://www.qbitai.com/2026/11/513654.html",
+      "summary": "整理桌面、归置鞋履、给绿植浇水……这家公司的展区内，竟然有25台家庭机器人同时自主干活，分工明确，全程无人类遥操。更厉害的是，基于公司自研的模型底座，这些机器人几乎一点就通，人类在它面前示范一遍，它立刻能理解意图并复现相同任务。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 5,
-      "title": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "summary": "Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争力。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "link": "https://www.qbitai.com/2026/11/513642.html",
+      "summary": "在某组消融实验中，面对Nemotron-Nano-8B，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成Llama-3.1-8B-Instruct，这个数字只剩下0.2%。在真实场景中，红队需要不断发现新的防御薄弱点，蓝队则要跟上越来越复杂的挑战，并能在安全前提下提供有帮助的回答。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 6,
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "link": "https://www.qbitai.com/2026/11/513507.html",
-      "summary": "刚刚，xAI华人联创张国栋、戴自航携手另一位xAI联创Manuel Kroiss宣布创办新公司Epochal，仅用90天，就从零搭建出了一台互联网时光机——Time Portal。这台时光机一口气囊括了30年的互联网历史（1996年至2026年），追踪超7万亿个URL，收录超1万亿历史网页，最细时间粒度甚至达到了分钟级。",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "link": "https://www.qbitai.com/2026/11/513627.html",
+      "summary": "15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 7,
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "link": "https://www.qbitai.com/2026/11/513611.html",
+      "summary": "当AI开始接管越来越复杂的长程任务，「可解释性」与行为对齐，显然已经不再只是科学家在实验室里才需要在乎的课题。如果你把Claude模型用于AI研究，它们会试图在每一个阶段搞破坏。这简直难以置信，我认为Anthropic应该为此负责。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
