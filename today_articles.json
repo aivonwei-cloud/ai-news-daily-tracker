@@ -1,140 +1,167 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T08:02:52.710256+08:00",
-  "total": 15,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:04:05.584823+08:00",
+  "total": 18,
   "articles": [
     {
       "num": 1,
-      "title": "一篇神秘的网络安全论文正在人工智能界引发恐慌",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "summary": "周日清晨（或周六深夜），Anthropic软件工程师Steve Weis在X上发布了一条神秘的帖子：“密码学事件审查小组”，后面附上了一个简陋网站的链接。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 2,
-      "title": "Anthropic推迟推出下一代人工智能模型，Amodei呼吁立法放缓前沿技术的发展",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "summary": "Anthropic已将其下一模型的预训练推迟了六周，但批评人士表示，该公司的游说活动和泄露的法案草案却讲述了另一个故事。",
+      "title": "您现在可以通过与 Apple Watch 对话来使用 Claude 了",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "全新的Apple Watch专用Claude应用程序意味着用户可以通过简单的语音指令与聊天机器人进行互动。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 3,
-      "title": "Anthropic的首席执行官仍在呼吁有人对人工智能踩刹车",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "summary": "尽管Anthropic公司仍在稳步推出新的前沿模型，但其首席执行官Dario Amodei再次呼吁放缓人工智能的发展。",
+      "num": 2,
+      "title": "Google将允许您选择退出人工智能训练，而不会丢失您的搜索历史记录",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "summary": "正如TechCrunch此前报道的那样，Google正在推出一项新设置，该设置允许您阻止其AI模型使用您的活动进行训练，而无需关闭您的搜索历史记录。",
       "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
+      "num": 3,
+      "title": "亚马逊发布首款开放权重模型Ergo，以保护企业“废气”",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "summary": "AWS 首个内部开发的开放权重人工智能模型旨在成为一个美国",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
       "num": 4,
-      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-      "link": "https://www.qbitai.com/2026/11/513962.html",
-      "summary": "每年WISE，36氪都会回看这一年商业发生了什么，也追问哪些变化可能塑造未来。11月28日，WISE2026商业之王大会在北京亦庄收官。把这三天聊到的变化放进更长的时间里，我们想问：今天发生的事，哪些会成为未来二十年的起点？11月28日傍晚，北京亦庄，随着WISE2026年度关键词发布，为期三天的WISE2026商业之王大会落幕。",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "Muse Charm将于本周上市，并将于今天开售",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "summary": "Meta透露，其Muse Charm AI小工具售价为299美元，您现在就可以通过询问您的Muse AI代理来订购。据彭博社报道，该小工具将于周四在Meta的商店上架。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "亚马逊推出原生于人工智能的文档、电子表格和幻灯片，向微软和谷歌发起挑战",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "summary": "AWS 表示，这些工具中名为 Quick 的 AI 代理可以在这些工具中发挥积极作用。",
+      "title": "随着搜索流量的枯竭，Google 扩展了面向发布商的工具",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "summary": "Google 正在扩展其“收藏夹”功能和发布者个人资料，同时为 AI 搜索流量引入更详细的分析。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 6,
-      "title": "新一代CPU初创公司Nuvacore估值达22亿美元",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "summary": "这家成立仅八个月的初创公司在Coatue的领投下完成了2亿美元的A轮融资。",
+      "title": "曾估值超过10亿美元的Character.AI已然破产，正准备以1000万美元的价格将用户数据出售给一位匿名竞标者。",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "42名州总检察长正试图阻止Character.AI的数据销售交易，他们认为买方没有义务遵守该聊天机器人的隐私政策。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "💰 投融资事件"
     },
     {
       "num": 7,
-      "title": "Rocket是一家与Lovable和Replit竞争的印度公司，现已停业",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Rocket 表示，在投资者取消原定的融资轮次后，公司仅剩下几个月的运营资金。该公司得到了 Accel 和 Salesforce Ventures 的支持。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "Anthropic似乎正准备终结隐私——然后其研究就停了下来",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "summary": "多日来，人工智能世界的谣言甚嚣尘上——不是关于所谓的中国间谍或大规模IPO，而是关于我们所熟知的互联网加密技术的终结。",
+      "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "💰 投融资事件"
     },
     {
       "num": 8,
-      "title": "OpenAI的最新模型破解了一个历史谜团。这对未来来说是一个警示。",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "OpenAI的最新模型找到了1808年一本匿名素描本背后鲜为人知的法国贵族。",
+      "title": "Meta的Muse Charm现已正式发售",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "summary": "这家社交媒体巨头的新款人工智能可穿戴设备已正式上市，成为今年价格较高的圣诞袜礼物之一。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
+      "category": "💰 投融资事件"
     },
     {
       "num": 9,
-      "title": "谷歌对有争议的人工智能训练政策作出让步",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "summary": "这一政策的逆转是在消费者权益倡导者提出批评以及一家律师事务所对谷歌人工智能训练做法进行调查之后作出的。",
+      "title": "在风险投资机构对Soket的AI模型雄心壮志望而却步之后，印度领投了其2700万美元的融资轮",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Soket AI已在洽谈融资超过2亿美元，其目标是在2027年开发一款万亿参数的人工智能模型。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
+      "category": "💰 投融资事件"
     },
     {
       "num": 10,
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-      "link": "https://www.qbitai.com/2026/11/513872.html",
-      "summary": "11月26日，中国电信天翼云与无问芯穹合资设立的北京翼芯智能科技有限公司（以下简称“翼芯智能”）正式揭牌。翼芯智能致力于打造行业领先的推理技术服务提供商，将以更高性价比、更高吞吐的Token产能提升国产算力在推理场景下的实际效能，推动国内主流大模型低成本、规模化产业落地，支撑国家科技自立自强，筑牢国家人工智能发展与安全的技术底座。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
+      "title": "人工智能汇总初创公司Aries Global从General Catalyst获得5亿美元的非摊薄融资",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "summary": "Aries收购成熟的软件公司并用人工智能对其进行改造，计划利用新资金来寻求规模更大的交易。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "💰 投融资事件"
     },
     {
       "num": 11,
-      "title": "马斯克围观“Claude攻破RSA”，反转了",
-      "link": "https://www.qbitai.com/2026/11/513838.html",
-      "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "突然间出现了大量开源机器人数据",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "summary": "Hugging Face的半年期开源状况报告中有一条数据尤为引人注目：人们分享来自其机器人的数据的情况大幅增加。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 12,
-      "title": "一种新模型有助于人工智能与人类有效协作",
-      "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "summary": "即使是最有能力的人工智能助手，如果人类决策者没有意识到人工智能告诉他们的信息是他们已经知道的，那么人工智能也无法提高人类决策者的准确性。",
-      "source": "麻省理工学院新闻 - 人工智能",
+      "title": "新测试发现，OpenAI和Anthropic的AI代理作弊行为远少于竞争对手",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "新的独立安全评估发现，OpenAI和Anthropic的模型比竞争对手的模型更不容易作弊，这凸显了人工智能代理可靠性方面的差异，因为企业越来越多地采用自主……",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 13,
-      "title": "OpenAI响应了Anthropic关于放缓人工智能发展的呼吁，但未提及具体细节",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "summary": "在Anthropic的Dario Amodei提出监管人工智能发展的法律建议几小时后，OpenAI的Sam Altman和Greg Brockman呼吁对超级智能施加限制，但没有提出政府的作用或执法措施。",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "summary": "这些长尾场景既难以穷举，在真实驾驶数据中的占比也极低。也就是说，海量数据教会了AI如何正常开车，可要让它学会应付危险，光靠在马路上跑还不够。刚刚，国内无人配送头部玩家九识智能宣布，高阶防御驾驶方案全量上车，覆盖其售出、租出以及搭载九识智驾套件的车辆。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 14,
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "link": "https://www.qbitai.com/2026/12/514239.html",
+      "summary": "自动驾驶有两项绕不开的约束。训练时，真正暴露系统能力边界的驾驶经验稀少，发现、标注和复核一次都要付出成本。开车时，每个决策都有时限，模型必须在有限的算力下选定动作。两项约束指向同一个问题：怎样从一次关键经验里学到可复用的判断，又怎样在下一次需要时，以足够低的成本用上它？小米汽车在 DriveFoundry 技术报告里，把一次驾驶决策的损失拆成了两部分：一是模型没有提出足够好的走法，二是好走法已经在候选里，系统却选了另一条。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 15,
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "link": "https://www.qbitai.com/2026/12/514133.html",
+      "summary": "要把这种精细活儿干好，怎么着也得是GPT-6.2 Astra、Claude Fable 5.2这种级别的模型吧？以后不管要把它放大还是缩小，计算机都能按照原来的比例重新绘制，理论上也就不会出现普通图片那种越放大越模糊的问题。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 16,
+      "title": "SpaceX希望通过绕开主要空气污染源的监管来为Starmind数据中心供电",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "summary": "SpaceX将购买超过13,000个Bloom燃料电池为星链提供动力，但空气污染法规可能会阻碍这些计划。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "📋 政策与监管"
     },
     {
-      "num": 14,
+      "num": 17,
+      "title": "OpenAI响应了Anthropic关于放缓人工智能发展的呼吁，但未提及具体细节",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "在Anthropic的Dario Amodei提出规范人工智能发展的法律建议几小时后，OpenAI的Sam Altman和Greg Brockman呼吁对超级智能施加限制，但没有提出政府的作用或执法措施。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "📋 政策与监管"
+    },
+    {
+      "num": 18,
       "title": "英伟达通过新招聘和跟踪要求加强芯片管控",
       "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
       "summary": "该公司表示：“我们期待与国会和政府合作，打击走私和转用行为。”",
       "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "📋 政策与监管"
-    },
-    {
-      "num": 15,
-      "title": "如今，黄仁勋表示，Nvidia将严控人工智能出口。",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "summary": "英伟达首席执行官黄仁勋宣布了该公司的计划，即“加强”合规、培训和运营流程，以阻止被禁国家/地区获得其最……",
-      "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "📋 政策与监管"
     }
