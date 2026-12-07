@@ -1,10 +1,37 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T08:02:08.957277+08:00",
-  "total": 11,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:01:45.945561+08:00",
+  "total": 7,
   "articles": [
     {
       "num": 1,
+      "title": "情绪编码初创公司Anything在估值达到1亿美元一年后关闭其AI应用生成器",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything 建议其应用开发客户迁移至竞争对手 Replit。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 2,
+      "title": "苹果公司可以为人工智能代理构建一个App Store",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "我们知道，苹果正在争分夺秒地将 Siri 打造成一个具备完全自主性的 AI 聊天机器人，并正努力将其与第三方服务整合。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 3,
+      "title": "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "就连 Pangram 的首席执行官 Max Spero 也认为，将该初创公司的 AI 检测工具视为“万无一失”是错误的。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 4,
       "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "summary": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
@@ -13,49 +40,22 @@
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 2,
-      "title": "OpenAI和Anthropic在互联网加密技术中发现了“弱点”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI和Anthropic发布联合声明，表示他们分别发现了互联网安全所依赖的加密技术的弱点。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 3,
-      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-      "link": "https://www.qbitai.com/2026/12/515122.html",
-      "summary": "退役方式致敬电影《终结者》：让机器人自己走到芬兰一家钢厂的电弧炉边，纵身跳进约1500℃的滚滚钢水中。从下一代机器人该怎么造，到具身智能究竟该如何实现规模化应用，张巍还讲了更多。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 4,
-      "title": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "summary": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
       "num": 5,
-      "title": "最新研究：失眠怕不是缺维D了",
-      "link": "https://www.qbitai.com/2026/12/515422.html",
-      "summary": "该研究由长期深耕认知衰老研究的约翰斯·霍普金斯大学博士生Diefei Chen，与长期研究睡眠及阿尔茨海默病的知名教授Adam Spira等人共同完成，目前已发表于权威期刊《The Journals of Gerontology： Series A》上。为了摸清其中的关联，研究团队对460名40岁以上、认知功能正常的中老年人（平均年龄约71岁，女性占52.8%）进行了血液样本检测与客观睡眠评估，并让他们戴上了腕部运动记录仪。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "💰 投融资事件"
+      "title": "OpenAI和Anthropic发现了互联网加密技术的“弱点”",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI和Anthropic发布了一份联合声明，称他们分别发现了互联网安全所依赖的加密技术的弱点。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
     },
     {
       "num": 6,
-      "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "台湾积体电路制造股份有限公司（台积电）首席执行官魏哲家知道每个人都想要——渴望、觊觎、期盼——更多的芯片。这家台湾芯片巨头是全球领先的先进芯片制造商，将在此提供相关服务。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "💰 投融资事件"
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "summary": "把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 7,
@@ -64,42 +64,6 @@
       "summary": "今天，我们有一期有趣的《解码器》节目——这是我们在AWS re:Invent大会上与Oliver Cameron一起录制的现场节目。",
       "source": "人工智能 | The Verge",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 8,
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "link": "https://www.qbitai.com/2026/12/515552.html",
-      "summary": "把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 9,
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "link": "https://www.qbitai.com/2026/12/515539.html",
-      "summary": "而主动放出这些重磅数据的，正是Anthropic联合创始人、Scaling Law奠基人之一Jared Kaplan。但更值得关注的是，Kaplan这次主动公开家底，居然是为了跟OpenAI首席科学家Jakub Pachocki展开一场技术辩论。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 10,
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "link": "https://www.qbitai.com/2026/12/515519.html",
-      "summary": "至于一群Agent怎么组织起来干活，两位研究人员当年还讨论了三种不同的体系结构，并针对工业制造场景设计了五类Agent。当然，当年的学习和记忆机制与今天大模型Agent的具体实现有很大区别，但研究人员面对的一些设计问题，确实延续到了今天。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 11,
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "link": "https://www.qbitai.com/2026/12/515458.html",
-      "summary": "最终，这个AI在满分126分的情况下，拿到了123分！而且本届人类选手中，只有唯一一位满分选手的成绩比它高。除了CMO之外，这个AI还在今年国际数学奥林匹克竞赛（IMO）拿下了32分（满分42分），比金牌线29分还高出了3分。",
-      "source": "量子位",
-      "lang": "zh",
       "category": "🔬 技术突破/模型"
     }
   ]
