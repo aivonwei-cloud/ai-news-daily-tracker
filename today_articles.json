@@ -1,70 +1,133 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:01:45.945561+08:00",
-  "total": 7,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:02:25.227049+08:00",
+  "total": 14,
   "articles": [
     {
       "num": 1,
-      "title": "情绪编码初创公司Anything在估值达到1亿美元一年后关闭其AI应用生成器",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "summary": "Anything 建议其应用开发客户迁移至竞争对手 Replit。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "Cohere 更新其开源转录模型，推出 Nano 版本",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Cohere的Transcription模型有一个清理语音的模式，适合听写。",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "苹果公司可以为人工智能代理构建一个App Store",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "summary": "我们知道，苹果正在争分夺秒地将 Siri 打造成一个具备完全自主性的 AI 聊天机器人，并正努力将其与第三方服务整合。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "link": "https://www.qbitai.com/2026/12/515753.html",
+      "summary": "这款模型总参数量为2850亿，其中激活参数量为170亿，支持百万Token上下文，主打的就是Coding和长程Agent任务。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary": "就连 Pangram 的首席执行官 Max Spero 也认为，将该初创公司的 AI 检测工具视为“万无一失”是错误的。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "link": "https://www.qbitai.com/2026/12/515661.html",
+      "summary": "12月6日，脸谱心智（FaceMind）正式发布面向回环模型的公开基准LoopBench（回环基准），同步提出一套中文术语与型号命名规范。首个大规模回环DiT视频生成模型Dragon-1.0也即将发布。token被译作“词元”，为中文社区提供了更统一的术语表达，Looped这种新架构也到了需要被正名的时候。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "link": "https://www.qbitai.com/2026/12/515631.html",
+      "summary": "而就在这几天，开放科研协作平台Shoal沙洲（shoal.club）上，一群散落在全球个人电脑里、没有中心调度的异步智能体（Agent）跨设备接力，悄然在数学研究领域取得了新进展： 另一边直接开进OpenAI、Anthropic锁死停更的数十万行机器证明腹地，做了一场外科手术式的“解剖”。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "OpenAI和Anthropic发现了互联网加密技术的“弱点”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI和Anthropic发布了一份联合声明，称他们分别发现了互联网安全所依赖的加密技术的弱点。",
-      "source": "人工智能 | The Verge",
+      "title": "Vibe-coding 初创公司 Anything 在估值达到 1 亿美元一年后关闭了其人工智能应用程序构建器",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "一切都在建议其应用程序构建客户迁移到竞争对手 Replit。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 6,
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "link": "https://www.qbitai.com/2026/12/515599.html",
-      "summary": "把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！",
+      "title": "特斯拉与 SpaceX 因估值分歧取消合并",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "summary": "特斯拉表示，它还将解散为处理合并而成立的特别委员会。",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lang": "en",
+      "category": "💰 投融资事件"
+    },
+    {
+      "num": 7,
+      "title": "QIZ Security 筹集了 1900 万美元的 A 轮融资，承诺在网络焦虑时期提供更好的加密技术",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "summary": "QIZ Security 正在研究在线安全中无所不在但经常被忽视的部分：加密。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "💰 投融资事件"
+    },
+    {
+      "num": 8,
+      "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "一个长达一小时的编码任务可能需要数百次模型调用。其中大多数都是例行公事：读取文件、运行测试、修复导入。少数决定任务是否成功。",
+      "source": "GitHub 博客",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 9,
+      "title": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI 寻求驳回 Tumbler Ridge 学校枪击案诉讼，并否认承担法律责任。几天前，一名联邦法官拒绝了 OpenAI 封存 ChatGPT 对话摘录的请求。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 10,
+      "title": "在人工智能世界中成为一名科学家意味着什么？",
+      "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "summary": "在未来，日益复杂的人工智能系统甚至可以快速解决最艰巨的科学难题，人类研究人员和研究机构将扮演什么角色……",
+      "source": "MIT News - Artificial intelligence",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "link": "https://www.qbitai.com/2026/12/515845.html",
+      "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 7,
-      "title": "Odyssey首席执行官Oliver Cameron教您如何训练机器人",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "summary": "今天，我们有一期有趣的《解码器》节目——这是我们在AWS re:Invent大会上与Oliver Cameron一起录制的现场节目。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
+      "num": 12,
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "link": "https://www.qbitai.com/2026/12/515814.html",
+      "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 13,
+      "title": "英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek 表示，它使用英伟达与中国政府之间秘密协议规定的技术，于 2024 年培训一名前沿法学硕士。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "📋 政策与监管"
+    },
+    {
+      "num": 14,
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "link": "https://www.qbitai.com/2026/12/515803.html",
+      "summary": "12月5日，由云南省人民政府、中国科学技术协会共同主办的2026腾冲科学家论坛在云南腾冲盛大开幕。本届论坛以“科学·智创世界 绿引未来”为主题，诺贝尔化学奖获得者奥马尔·亚吉、图灵奖获得者约翰·霍普克罗夫特，120余位院士、98位国内外大学校长、480多位专家学者和720多名企业家齐聚“极边第一城”，共同探索科技创新与产业创新深度融合的未来。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "📋 政策与监管"
     }
   ]
 }
