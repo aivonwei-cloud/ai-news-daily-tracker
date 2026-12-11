@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T08:04:26.849671+08:00",
-  "total": 12,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:03:57.947652+08:00",
+  "total": 14,
   "articles": [
     {
       "num": 1,
-      "title": "X的前产品总监创立了名为Foil的信任基础设施初创公司",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "summary": "随着智能体日益融入数字生活，一家新成立的初创公司正致力于帮助企业区分有益机器人和有害机器人。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "2026 年 5 月 GitHub 安全事件的最新情况",
+      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "summary": "GitHub 正在发布本次更新，涉及此前报告的 2026 年 5 月数据泄露事件，旨在向客户和更广泛的社区清楚说明事件经过、我们从中吸取的教训，以及……",
+      "source": "GitHub 博客",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "Claude 的新“探索”页面将让您找到同事创建的构件",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "summary": "Anthropic还将发布一个精心策划的公共制品页面。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "summary": "得益于今天发布的HomeView软件版本27.3，Apple现在允许HomeView用户与ChatGPT、Gemini和Claude等第三方AI聊天机器人进行对话。这是……的首次重大软件更新。",
+      "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "随着谷歌推出其AI代理“minis”，Meta的Muse也登陆Messenger",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "summary": "此次扩展将以一种人们已经熟悉的形式——即消息应用——让更多人接触到Muse，而不是要求他们下载一个单独的应用来运行AI……",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "Google 的全新 Gemini 转录模型已直接内置于应用中",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "summary": "谷歌表示，该公司将推出两种用于音频转录的新型人工智能模型，它们将在Gemini应用中提供使用。",
+      "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "ChatGPT再次成为苹果在美国最受欢迎的免费iPhone应用程序",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "summary": "ChatGPT 之后是 Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail 和 CapCut。",
+      "title": "Chrome 中的 Gemini 现在可以自动应用已保存的 AI 技能",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "summary": "现在，您可以让 Chrome 自动应用技能，与 Gemini 对话以创建技能，并在您的指令旁边添加参考文件。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "曾将Fig出售给亚马逊的创始人筹集了4100万美元，旨在将Vibe Coding带入企业",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "summary": "Hercules 得到 General Catalyst 和 a16z 的支持，旨在帮助企业用 AI 生成的定制应用程序取代现成软件。",
+      "title": "Instinct 将其 AI 代理引入支持 RCS 的 Google Messages",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "通过与Google的合作，AI助手正在扩大其覆盖范围，让用户可以通过RCS与其互动，无需下载新的应用程序。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
@@ -59,15 +59,42 @@
     },
     {
       "num": 7,
-      "title": "亿万富翁投资者查麦斯·帕利哈皮蒂亚（Chamath Palihapitiya）押注亚利桑那州将成为下一个人工智能数据中心的热点",
-      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "summary": "Chamath Palihapitiya和Anita Verma-Lallian正押上数亿资金，赌亚利桑那州将成为下一个人工智能基础设施枢纽，而电力限制和社区反对正威胁着数据中心的开发……",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "我戴了一周谷歌的时尚新款AI眼镜",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "summary": "一个陌生人和一个同事都说我戴着Gentle Monster的眼镜看起来像个坏婊子。本周早些时候，我站在纽约公共图书馆外面，在出租车的喇叭声中大声喊叫，与Gemini聊天。",
+      "source": "人工智能 | The Verge",
       "lang": "en",
-      "category": "💰 投融资事件"
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 8,
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "link": "https://www.qbitai.com/2026/12/516410.html",
+      "summary": "Agent正迅速深入千行百业的业务深水区——开发者把整个代码仓库交给AI，机器人被带进工厂，大模型甚至已经开始参与科学研究，协助攻破像「黎曼猜想」这样的世纪难题。12月9日，量子位MEET2027智能未来大会在北京举行。以「智行合一·驭见未来」为主题，21位来自科研和产业一线的嘉宾，讨论了Agent时代的方方面面。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 9,
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "link": "https://www.qbitai.com/2026/12/516318.html",
+      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 10,
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "link": "https://www.qbitai.com/2026/12/516244.html",
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
       "title": "OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
       "summary": "OpenAI详细介绍了ChatGPT中的新防护措施，旨在干预“持续表现出对暴力感兴趣且令人担忧”的对话，包括自动聊天警告、结束对话和暂停……",
@@ -76,40 +103,31 @@
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 9,
-      "title": "以跨学科专业知识应对社会的最大挑战",
-      "link": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-      "summary": "麻省理工学院社会与工程系统（SES）博士项目由数据、系统与社会研究所（IDSS）发起，自2016年招收首批学生以来，已发展成为一个……",
-      "source": "麻省理工学院新闻 - 人工智能",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 10,
-      "title": "World Mechanics 成立，并获得3000万美元的资金，用于深入研究为机器人提供动力的AI",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "summary": "一家新实验室表示，它将深入神经网络，了解生成式人工智能是如何理解物理世界的。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 11,
-      "title": "人工智能的杰文斯悖论可能正在失去动力",
-      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "summary": "Citadel Securities和企业支出平台Ramp的最新研究表明，为人工智能基础设施支出的激增提供合理依据的人工智能杰文斯悖论正开始显现裂痕。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
       "num": 12,
-      "title": "麻省理工学院的一项研究发现，数据中心会产生从太空中都能检测到的污染",
-      "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "summary": "一些人工智能数据中心的能耗相当于一座小城市的能耗。",
-      "source": "麻省理工学院新闻 - 人工智能",
+      "title": "Jensen Huang表示，Nvidia将“保留”人工智能云系统的所有权，以打击芯片走私",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "summary": "英伟达首席执行官黄仁勋表示，该公司将采取一项新的合规政策，以应对对芯片走私的担忧。",
+      "source": "人工智能 | The Verge",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
+      "category": "📋 政策与监管"
+    },
+    {
+      "num": 13,
+      "title": "面向普通人的加密技术",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "summary": "上周，联邦政府表示，人工智能公司已在一些保护互联网的加密技术中发现了漏洞。但具体细节并不完整。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "📋 政策与监管"
+    },
+    {
+      "num": 14,
+      "title": "受Nvidia紧缩政策影响，Nscale的Anthropic数据中心暂停建设",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "英伟达的紧缩时代似乎正在影响Nscale，该公司表示将暂停为Anthropic建设的数据中心的施工。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "📋 政策与监管"
     }
   ]
 }
