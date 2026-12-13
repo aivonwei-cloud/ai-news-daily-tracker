@@ -1,19 +1,37 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T08:03:04.903248+08:00",
-  "total": 13,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:02:27.951367+08:00",
+  "total": 9,
   "articles": [
     {
       "num": 1,
-      "title": "OpenAI 表示，GPT-6.3 Astra 现在能够原生理解视频和音频",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "summary": "OpenAI正在推出GPT-6.3 Astra，这是该公司一款全新、更高效的旗舰人工智能模型，该公司表示，该模型首次能够原生感知音频和视频。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "link": "https://www.qbitai.com/2026/12/516705.html",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "link": "https://www.qbitai.com/2026/12/516677.html",
+      "summary": "讲真，其实自打Personal Agent概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 3,
+      "title": "OpenAI 表示 GPT-6.3 Astra 现在可以原生理解视频和音频",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI 正在推出 GPT-6.3 Astra，这是其新的、更高效的旗舰 AI 模型，该公司表示该模型首次可以本地感知音频和视频。",
+      "source": "人工智能 |边缘",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 4,
       "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
       "link": "https://www.qbitai.com/2026/12/516661.html",
       "summary": "就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型Gemini Transcribe 1和Gemini Transcribe Live 1（分别负责录音文件转写和实时语音转录），以及DeepMind的新分子生物学模型AlphaFold Kinome。",
@@ -22,7 +40,7 @@
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 3,
+      "num": 5,
       "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
       "link": "https://www.qbitai.com/2026/12/516571.html",
       "summary": "视频地址： https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA 而这背后的AI，便是商汤正式开源的实时交互数字人生成模型——SenseNova Realita，与之同步上线的还有实时视频交互SenseNova Realita API。",
@@ -31,91 +49,37 @@
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 4,
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "link": "https://www.qbitai.com/2026/12/516558.html",
-      "summary": "MiniMax刚刚宣布，开启内部模型MIM（MiniMax Internal Model）的小范围内测，仅向受信任的科研机构、企业和研究人员等开放。出于安全考量，MiniMax决定采取“分级发布”策略。M4面向公众及开发者开放，部分仍需进一步评估的前沿科研能力，则通过内部模型MIM向专业研究群体定向开放。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 5,
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "link": "https://www.qbitai.com/2026/12/516549.html",
-      "summary": "近日，无问芯穹成功中标2026年广东产互中试基地深圳AI+PC新建工程，中标金额约1234万元（不含税）。该项目由联通（广东）产业互联网有限公司招标，聚焦AI PC个人智能助手建设，围绕「端云协同×AI Agent×端侧模型×场景智能」，开展端侧操作系统与端云协同架构、场景专用模型、智能应用、整机推理优化及原型机集成验证等建设，打造面向办公场景的全栈AI PC解决方案。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
       "num": 6,
-      "title": "性、毒品和安全审查：人工智能国有化的弊端",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary": "据Axios报道，美国官员和顶级人工智能公司正在讨论如何以可能将前沿研究归类为国家安全机密或要求更严格的联邦监管的方式将人工智能国有化。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "研究人员通过视频游戏阻止人工智能网络攻击",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "安全公司 Tracebit 证明，在某些情况下，视频游戏可能会分散负责执行网络攻击的人工智能代理的注意力。",
+      "source": "人工智能 |边缘",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 7,
-      "title": "在引发强烈抗议后，Chamberlain决定不拥有您的数据",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "summary": "周五，我们曾向您介绍过，车库门遥控器巨头Chamberlain在新版MyQ服务条款中，似乎赋予了自己一项永久许可，可以对您的数据为所欲为，包括用于训练人工智能……",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516713.html",
+      "summary": "当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗？为完整呈现廖文龙的思考，在不改变原意的基础上，量子位对演讲内容进行了整理编辑，希望能给你带来更多启发。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 8,
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "link": "https://www.qbitai.com/2026/12/516523.html",
-      "summary": "OpenAI已经解散数学团队，成员被通知「去做对模型更有用的事」（go make them useful）。与此同时，在爆料末尾，@nihilunbounded还顺带cue了一下Anthropic研究员、哈佛休假数学家Levent Alpöge，并在文末感慨「Levent赢了」。",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "性、毒品和安全许可：人工智能国有化的麻烦",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "据 Axios 报道，美国官员和顶级人工智能公司正在讨论将人工智能国有化的方式，这种方式可能会将前沿研究归类为国家安全机密或需要更严格的联邦监督。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 9,
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516452.html",
-      "summary": "当大模型在云端不断攻克复杂的数学、编程难题，通用智能的另一条演进路径也在加速：从数字空间走向物理世界。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 10,
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "link": "https://www.qbitai.com/2026/12/516501.html",
-      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "📋 政策与监管"
-    },
-    {
-      "num": 11,
-      "title": "Jensen Huang表示，Nvidia将“保留”人工智能云系统的所有权，以打击芯片走私",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "英伟达首席执行官黄仁勋表示，该公司将采取一项新的合规政策，以应对对芯片走私的担忧。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "📋 政策与监管"
-    },
-    {
-      "num": 12,
-      "title": "面向普通人的加密技术",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "summary": "上周，联邦政府表示，人工智能公司在保护互联网的一些加密技术中发现了漏洞。具体细节并不详尽。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "📋 政策与监管"
-    },
-    {
-      "num": 13,
-      "title": "受Nvidia紧缩政策影响，Nscale的Anthropic数据中心暂停建设",
-      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "summary": "Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为Anthropic建造的数据中心的施工。",
+      "title": "前 OpenAI 和 Anthropic 安全内部人士请求立法者约束前雇主",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "前 OpenAI 和 Anthropic 安全员工正在推动立法以减缓前沿人工智能的发展，理由是担心实验室内部的竞争压力削弱了确保 A…",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "📋 政策与监管"
