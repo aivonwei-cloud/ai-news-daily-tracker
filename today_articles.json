@@ -1,97 +1,124 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T08:01:41.231902+08:00",
-  "total": 10,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:02:17.408872+08:00",
+  "total": 13,
   "articles": [
     {
       "num": 1,
-      "title": "2027年，苹果可能会推出智能眼镜和多款iPhone",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "苹果将以一系列新产品来庆祝iPhone问世20周年。",
+      "title": "苹果表示 Siri Recap 和 Live Rewind 不会随其最新软件更新一起提供",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "苹果表示，它将继续完善其音频智能功能，同时在其应用程序和设备上推出新的 Siri AI 工具。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻止人工智能网络攻击",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "研究人员发现了一种不寻常的工具，该工具可以帮助应对日益严峻的由人工智能驱动的网络攻击威胁。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "OpenAI 声称 ChatGPT 将比 Skydive 更快地使用您的计算机",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI 正在对 ChatGPT 的 macOS 桌面应用程序进行重大升级，称它现在可以控制你的计算机“只需要人类所需时间的一小部分”就能完成任务。它正在呼唤速度……",
+      "source": "人工智能 |边缘",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "link": "https://www.qbitai.com/2026/12/516918.html",
-      "summary": "报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。《2026年度AI十大趋势报告》从具体事件出发，综合技术进展、产品实践、企业行动与产业变化，提炼出十项已经成形的发展方向，并进一步研判它们将如何影响下一阶段的AI研发与应用落地，以期为企业管理者、投资机构和科技从业者提供一份战略参考。",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "Apple iOS 27.3 更新扩展了 Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple 刚刚发布了 iOS 27.3，引入了 Siri AI 的扩展功能，同时对 iPhone 上的 Safari、健康和 Apple TV 应用程序进行了额外更新。",
+      "source": "人工智能 |边缘",
+      "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516849.html",
-      "summary": "随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "苹果推迟了 Siri Recap 和 Live Rewind 的发布",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "summary": "Siri Recap 和 Live Rewind 将保留在开发者测试版和公共测试版中。",
+      "source": "人工智能 |边缘",
+      "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "link": "https://www.qbitai.com/2026/12/516739.html",
-      "summary": "视频链接：https://mp.weixin.qq.com/s/-Gl7lxEwg40jZHN93tjE7Q 在智能体编程基准测试Terminal-Bench 4.1中，GPT-6.3 Astra以67.3%的得分力压御三家：",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "苹果首席执行官 John Ternus 表示，他“每天多次”使用人工智能，而不仅仅是 Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "如果你问 John Ternus，苹果在人工智能方面并不是“被动”——它只是不想“为了技术而提供技术”。苹果在人工智能功能上的缓慢推出是面临的最大问题之一……",
+      "source": "人工智能 |边缘",
+      "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 6,
-      "title": "Claude用户最迫切的需求是人工智能安全性",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们希望公司提供什么。",
+      "title": "Perplexity 估值达 350 亿美元，Nvidia 参与",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity 向企业人工智能的转型正在发挥作用。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
+      "category": "💰 投融资事件"
     },
     {
       "num": 7,
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "link": "https://www.qbitai.com/2026/12/516837.html",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
+      "title": "Kara 融资 820 万美元，用实验室制造的钻石冷却 AI 芯片",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "冷却人工智能芯片已成为该行业最顽固和昂贵的瓶颈之一。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "💰 投融资事件"
     },
     {
       "num": 8,
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "link": "https://www.qbitai.com/2026/12/516751.html",
-      "summary": "而且，OpenAI这次给出的还是适用范围更广的扩展黎曼猜想（Extended Riemann Hypothesis，ERH）的证明，经典黎曼猜想只是其中的一个特例。除此之外，论文还给出了关于Dirichlet L函数、Hecke L函数以及Artin L函数的相关结果。",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "link": "https://www.qbitai.com/2026/12/517193.html",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
       "source": "量子位",
       "lang": "zh",
-      "category": "🔬 技术突破/模型"
+      "category": "💰 投融资事件"
     },
     {
       "num": 9,
-      "title": "研究人员通过视频游戏挫败了人工智能网络攻击",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "summary": "安全公司Tracebit展示了在某些情况下，视频游戏可能会分散负责实施网络攻击的AI代理的注意力。",
-      "source": "人工智能 | The Verge",
+      "title": "OpenAI 的 Skydive 提供高速语音控制计算机使用",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive 允许您通过直接与 OpenAI 的模型对话来控制您的计算机。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 10,
-      "title": "OpenAI和Anthropic的前安全内部人士向立法者求助，以期约束其前雇主",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary": "OpenAI和Anthropic的前安全员工正在推动立法，以放缓前沿人工智能的发展，他们表示担心实验室内部的竞争压力会削弱确保……的努力。",
+      "title": "Gemini AI 正在进行缪斯般的代理改造",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "谷歌正在对 Gemini 进行一次重大改造，使其外观和工作方式与 Meta 的 Muse 等热门人工智能代理更加相似。谷歌在这方面正在追赶。",
+      "source": "人工智能 |边缘",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
+      "title": "谷歌新的 Gemini 代理将挑战 Muse 和 Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "谷歌正在向美国、加拿大、澳大利亚和韩国的用户提供新的 Gemini 代理。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "📋 政策与监管"
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 12,
+      "title": "出版商表示，Meta 计划进行图书扫描操作，以训练人工智能阅读数百万本书",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "summary": "Meta 旨在通过购买数百万份实体书并通过工业扫描仪运行它们来训练其人工智能模型，从而避免图书盗版问题——在此过程中可能会破坏它们……",
+      "source": "人工智能 |边缘",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 13,
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517194.html",
+      "summary": "但面对国内三线以下城市患者以及不擅长阅读长篇文字的老年人，纸面上的高分依旧无法直接转化为可用的医疗服务。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
     }
   ]
 }
