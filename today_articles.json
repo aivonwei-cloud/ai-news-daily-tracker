@@ -1,91 +1,100 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T08:03:04.310373+08:00",
-  "total": 15,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:03:30.382335+08:00",
+  "total": 13,
   "articles": [
     {
       "num": 1,
-      "title": "Gemini 的电脑版现已在 Mac 上免费提供",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google 表示，现在 macOS 版 Gemini 应用中已可免费使用电脑功能，因此您可以使用 Gemini 处理桌面上的繁琐或重复性任务。",
-      "source": "人工智能 | The Verge",
+      "title": "谷歌推出首款专用前沿网络模型Titanium",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "该公司表示，谷歌的首个专用前沿网络模型具备强大的功能，曾被用于帮助研究人员发现关键系统的零日漏洞。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "英伟达是最新一家用其首个开放权重决策模型挑战 Jev 的公司",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "summary": "虽然世界上有很多人仍在思考英伟达首席执行官的失宠，但其员工仍在努力工作，发运产品，包括其首个决策模型。",
+      "title": "Muse登陆美国Meta AI眼镜",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "此次升级将使佩戴者能够访问Muse的互联应用程序和服务，在不同设备之间继续对话，并使用自定义唤醒词。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "Muse AI现已推出Windows版应用",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "summary": "Meta现正推出其热门AI代理Muse的Windows版应用，您可以从Microsoft Store下载该应用。",
+      "title": "您现在可以与Meta的AI智能眼镜Muse交谈了",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "summary": "Meta正开始在美国的AI智能眼镜上推出Muse，作为一项测试版功能，让用户能够通过Muse的名字唤醒眼镜。",
       "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "微软前高管乔·贝尔菲奥雷（Joe Belfiore）带着一款全新的人工智能应用回归",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "summary": "一款全新的 AI 聊天应用已然面世，但它并不是要完全取代 ChatGPT、Claude、Copilot 或 Gemini。",
+      "title": "谷歌放弃了迫使学校允许使用人工智能摘要进行搜索的计划",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "summary": "根据与美国联邦贸易委员会（FTC）达成的和解协议，谷歌已撤销其在面向学校的产品中要求提供AI概览和其他功能的政策。",
       "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "Public的新交易平台以人工智能为核心",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "summary": "数字经纪公司Public正在为其内置人工智能功能的新交易平台推出候补名单。",
-      "source": "人工智能 | The Verge",
+      "title": "Cognition收购Zellic，这是其在短短数月内的第二笔网络收购",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "AI编码代理Devin的制造商收购了另一家初创公司，以拓展其网络安全产品。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 6,
-      "title": "OpenAI的安全审计机构之一Goodfire以21亿美元的估值筹集了2亿美元资金",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "summary": "Goodfire成立于2024年，是OpenAI最近聘用的少数几家公司之一，旨在帮助OpenAI更好地了解（并控制）其创建的强大模型。",
+      "title": "专注于代理安全的网络安全初创公司Cyera筹集了10亿美元",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary": "Cyera是一家销售软件平台的公司，该平台旨在帮助公司监控和批准代理行为，该公司目前的估值为200亿美元。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "💰 投融资事件"
     },
     {
       "num": 7,
-      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-      "link": "https://www.qbitai.com/2026/12/517316.html",
-      "summary": "上周刚刚官宣完成超亿元天使轮融资并公开核心团队阵容，仅隔数日，这家具身智能新锐，便在全球公开榜单上交出了一份技术验证答卷。这是该团队为机器人设计的闭环执行系统System 0.5的首个原型。Logic-S0.5一举突破平均成功率40%大关，以48.40分的综合得分、42.35%的平均成功率，包揽RoboDojo-Sim主榜双项第一，登顶具身评测「珠峰」。",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "OpenAI的安全审计机构之一Goodfire以21亿美元的估值筹集了2亿美元",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary": "Goodfire成立于2024年，是OpenAI最近聘请的少数几家公司之一，旨在帮助OpenAI更好地了解（并控制）其所创建的强大模型。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
       "category": "💰 投融资事件"
     },
     {
       "num": 8,
-      "title": "甲骨文对看空人工智能的投资者嗤之以鼻，表示其人工智能的建设“资金充足”，直至2030年。",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "summary": "尽管如此，甲骨文的剩余履约义务仍表明了资本支出与收入之间的差距。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "如何使用评估来提高 GitHub Copilot 的有效性",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "summary": "您使用技能让 GitHub Copilot 处理您的重复性任务。但是，对于不同的输入和不同的模型，您如何知道某个技能是否真的能正确处理工作的每个部分呢？",
+      "source": "GitHub 博客",
       "lang": "en",
-      "category": "💰 投融资事件"
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 9,
-      "title": "在Nvidia的参与下，Perplexity的估值升至350亿美元",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "Perplexity 向企业级人工智能的转型正在奏效。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "ChatGPT的Skydive是对人工智能计算机未来的大胆展望",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "summary": "Skydive很善于倾听。如果有合理的替代方案，我通常不愿意与技术打交道。",
+      "source": "人工智能 | The Verge",
       "lang": "en",
-      "category": "💰 投融资事件"
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 10,
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "summary": "刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño（墨西哥辣椒）的首份AgentX成绩。在Meta的8160亿参数模型Muse Spark Open上，两套系统的P90端到端延迟只差了0.03秒。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
       "link": "https://www.qbitai.com/2026/12/517454.html",
       "summary": "比如X上这位老哥，直接让GPT-6.3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来。而且老哥玩得还挺细，觉得里面指挥家和观众的动作不够自然，又让AI自己去找真人视频，学习一下人家是怎么挥手的，回来再改一遍。",
@@ -94,43 +103,16 @@
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 11,
-      "title": "Claude 现在允许您在 iOS 和 Android 上创建小部件",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "summary": "该公司表示，用户只需向Claude描述小部件，它就会为您组建一个小部件。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
       "num": 12,
-      "title": "Neuralwatt表示，无需新建发电厂即可将推理能力翻倍——方法如下",
-      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "summary": "Neuralwatt开发了一种软件，据称该软件可以让当今的数据中心在无需额外电力的情况下处理两倍的推理量。",
+      "title": "各州总检察长表示，他们不需要新的法律来约束尖端人工智能",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "四位州总检察长正在援引长期存在的疏忽、公共滋扰和其他法律，以阻止潜在的危险前沿人工智能开发，而不是等待立法者通过新的……",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
+      "category": "📋 政策与监管"
     },
     {
       "num": 13,
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "link": "https://www.qbitai.com/2026/12/517395.html",
-      "summary": "上个月，伯克利拿下CoRL 2026最佳论文的SuperMimic，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。既然机器人在虚拟世界里练功如此高效，甚至通过大规模并行训练获得复杂动作能力，那么，供机器人训练的大规模数字世界该怎么造？",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 14,
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "link": "https://www.qbitai.com/2026/12/517336.html",
-      "summary": "12月14日，正行创新（Striding AI）联合清华大学、无问芯穹正式开源新一代实时具身System 2模型Lento 1.0及首个具身智能体推理基础设施RUAInfer，将场景理解、任务规划到运动控制的真机端到端闭环决策时延压缩到亚秒级：单卡部署下仿真端到端中位时延0.57秒，真实机械臂上的端到端闭环决策时延0.89秒，较闭源旗舰模型GPT-6 Astra分别提速18.1倍和12.5倍。Lento 1.0还以纯仿真训练实现了强泛化与多机型零样本真机迁移。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 15,
       "title": "据报道，英伟达暂停向中国出货人工智能芯片",
       "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "summary": "尽管根据美国现行法规，Nvidia 在技术上被允许向中国销售多款人工智能芯片，但该公司仍暂停了这些芯片的出货。",
