@@ -1,10 +1,28 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T08:03:31.409411+08:00",
-  "total": 14,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:01:53.486804+08:00",
+  "total": 12,
   "articles": [
     {
       "num": 1,
+      "title": "美国联邦航空管理局（FAA）的举报人表示，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 2,
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "link": "https://www.qbitai.com/2026/12/517989.html",
+      "summary": "дёҖи§үзқЎйҶ’пјҢеҸҲжңүж–°зҡ„е…ғзҙ е‘ЁжңҹиЎЁиҰҒиғҢдәҶрҹҳӯгҖӮ еҲҡеҲҡпјҢи°·жӯҢеҸ‘еёғGemini HeliumпјҲж°ҰпјүпјҢеҸҲжҳҜдёӘж–°FlashжЁЎеһӢгҖӮи·қзҰ»дёҠдёҖд»ЈGemini 4 HydrogenпјҲж°ўпјүеҸ‘еёғпјҢжүҚиҝҮеҺ»дёҖдёӘеӨҡжңҲвҖҰвҖҰ",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 3,
       "title": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "summary": "OpenAI 本周早些时候刚刚在 macOS 上推出了适用于电脑的 Skydive 语音控制模式，但 OpenAI 今天宣布，该模式现已在适用于 Windows 的 ChatGPT 桌面应用程序上推出。",
@@ -13,16 +31,16 @@
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 2,
+      "num": 4,
       "title": "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "该数字权利组织还推出了一个免费的浏览器扩展程序，用于删除Google和Bing上由人工智能生成的内容摘要。",
+      "summary": "该数字权利组织还推出了一款免费浏览器扩展程序，可从Google和Bing中删除由人工智能生成的内容摘要。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 3,
+      "num": 5,
       "title": "将自定义 CodeQL 查询添加到代码扫描",
       "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
       "summary": "CodeQL 是一种静态代码分析工具，可发现代码中的漏洞，并内置于 GitHub 的代码扫描功能中。",
@@ -31,26 +49,8 @@
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 4,
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "link": "https://www.qbitai.com/2026/12/517972.html",
-      "summary": "出题人阵容也是很特别，基本没有算法研究员，都是金融业内人士，约40位现任或曾任职于黑石、TPG、贝恩资本等顶尖机构的资深金融专家。GPT、Claude、Gemini等8个全球前沿大模型，在模拟真实上班接活的简短指令下，愣是没有一个能考到40分。哪怕最强的Claude Opus 5.5也只拿到了38.3分。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 5,
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "link": "https://www.qbitai.com/2026/12/517876.html",
-      "summary": "Livo名称来源于Living（活着）、World（世界）与Orbit（闭环反馈）三个关键词，从产品形态上看，它像一款AI互动叙事产品。用户可以进入不同的故事世界，与虚拟角色自由对话、建立情感关系，共同推动故事的发展。一眨眼小半年过去，现在Livo已经进入二测，快看漫画团队也开始在arXiv上发AI论文、做Benchmark了。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
       "num": 6,
-      "title": "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全末日",
+      "title": "a16z明星人物Martin Casado谈论我们为何不应害怕人工智能安全末日",
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "summary": "Andreessen Horowitz的明星人工智能投资者Martin Casado表示，在所有让他对人工智能感到担忧的事情中（他有一份清单），网络安全并不让他感到害怕。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
@@ -68,66 +68,48 @@
     },
     {
       "num": 8,
-      "title": "印度的深度科技雄心与风险投资机构的风险偏好相冲突",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "summary": "Copperhead在筹资方面举步维艰，与此同时，2026年获得首笔投资的印度深度科技初创企业数量下降了53%。",
+      "title": "Anthropic 是出于安全考虑而限制人工智能研究，还是为了“削弱”竞争对手？",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic表示：“我们预计这种做法不会受欢迎。”",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "💰 投融资事件"
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 9,
-      "title": "Anthropic 希望放缓人工智能的发展步伐。华尔街则押注于加速发展。",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "尽管这家人工智能公司、安全研究人员和立法者正在推动对日益强大的人工智能模式的发展速度施加限制，但华尔街预计Anthropic的收入将达到万亿美元……",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 10,
-      "title": "OpenAI 为 ChatGPT 添加了实时视频聊天功能",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "这意味着用户可以通过手机摄像头向ChatGPT展示周围环境，从而根据所看到的内容获得答案。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 11,
-      "title": "Concerto Biosciences正在发掘微生物群落的力量",
-      "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "summary": "为了研究微生物的功能，科学家们通常会在实验室中将它们分离出来，观察它们在不同条件下的行为。但微生物在自然界中很少单独存在。",
-      "source": "麻省理工学院新闻 - 人工智能",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 12,
-      "title": "Anthropic希望科学家们来测试Claude的数千项生物学“发现”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "summary": "Anthropic表示，其Claude人工智能代理已在生物学领域产生了“数以万计”的潜在发现。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 13,
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "link": "https://www.qbitai.com/2026/12/517864.html",
-      "summary": "效力谷歌整整27年，从初代搜索引擎一路搞到分布式系统、TPU和大模型的传奇程序员，临走前，连自己手头项目的算力都没能保住。2019年卸任管理职务、一度过上半退休生活的布林，被ChatGPT炸回一线后，已经彻底接管了这家巨头的方向盘。",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "summary": "在探索宇宙底层规律的数学界，悬而未决百余年的猜想被Claude摘获；在构筑万物的代码世界里，程序员安身立命之物正被AI大规模接管；连集技术、审美与想象力于一身的第九艺术，也感受到了前所未有的冲击，强如冯骥亦难掩焦虑。「我很早就意识到这些了，所以还挺幸福的，比如说像陶哲轩，他们是最近才意识到的，我觉得他们就比较惨了。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 14,
-      "title": "英伟达董事会被要求明年公开作证芯片走私事件",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "summary": "愤怒的立法者希望就Nvidia在涉嫌向中国走私人工智能芯片一事中的角色得到更多答案。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "📋 政策与监管"
+      "num": 10,
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "summary": "完事儿GPT-6.3 Astra还手搓了一个交互式3D模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。这位网友一共拿6个汽车故障案例考了考Astra，结果5个一次答对，唯一没答对的那个，正确答案也出现在了第二候选项里。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "summary": "就在刚刚，Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时的专访，谈及Anthropic的竞争策略、下一代模型研发进展，以及近期备受关注的AI破解密码学事件。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 12,
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "link": "https://www.qbitai.com/2026/12/517995.html",
+      "summary": "最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和ChatGPT辅助完成的数学论文。Manjul Bhargava（曼朱尔·巴尔加瓦）现任普林斯顿大学数学教授，是当代数论领域的领军人物。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
     }
   ]
 }
