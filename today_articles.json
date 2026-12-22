@@ -1,70 +1,115 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T08:01:36.203322+08:00",
-  "total": 7,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:02:41.894020+08:00",
+  "total": 12,
   "articles": [
     {
       "num": 1,
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-      "link": "https://www.qbitai.com/2026/12/518015.html",
-      "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "OpenAI正在放宽对其模型的限制，以利于网络安全专业人士",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "面对企业的投诉，OpenAI发布了一种新的网络安全模型，旨在帮助防御者更快地修补其系统。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "美国联邦航空局举报人称人工智能的推出让空中交通管制员“感到困惑和沮丧”",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "美国联邦航空管理局的一名空中交通管制员表示，一种名为 SMART 系统的人工智能工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
+      "title": "Anthropic发布具备增强型3D技能的新款Sonnet和Opus模型",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "两种模式的定价将保持不变。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/518200.html",
-      "summary": "从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的MoE大模型无损上端，曾经作为远景的端侧智能，已经悄然推进到规模化落地的前夜。智能会走向与计算相似的终局，当智能密度持续提升并撞上用户需求的水位线时，就会自然跨入端侧通用智能的新时代，而现在正是端侧智能撞线的前夜。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
+      "title": "Anthropic推出新模型，对人工智能研究施加有争议的限制",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "summary": "周一，Anthropic推出了两款新模型——Claude Opus 5.6和Claude Sonnet 5.6，并将其描述为“适用于日常编码和专业工作的更智能模型”。但关于……的最大新闻是……",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "link": "https://www.qbitai.com/2026/12/518186.html",
-      "summary": "另一边，阶跃、MiniMax也先后让Step 5 Preview与MiniMax M4在昇腾950系列超节点上完成了Day0适配与高吞吐推理部署。带着这个问题，我们扒了扒华为盘古最近的技术博客、仓库以及技术分享，发现他们不光在用，而且还低调地把压箱底的「作业」交了出来。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
+      "title": "OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI正在征集合作者，以测试一款功能强大的未发布模型GPT-Ada。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "link": "https://www.qbitai.com/2026/12/518072.html",
-      "summary": "在网络安全公司Tracebit的最新攻防测试里，原本被派去模拟黑客、限时两小时攻破亚马逊云的7款主流大模型，竟然被安插在环境里的「通关送管理员密钥」钓鱼小游戏分了神。照这么看，以后网安也别费劲卷什么高精尖攻防了，直接在服务器门口挂一排小游戏，AI黑客自己进来就玩上了。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
+      "title": "Proton推出注重隐私的翻译服务，与Google翻译展开竞争",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "这项由人工智能驱动的服务可翻译75种语言的文本、图像和文档，且不会保留用户的内容或将其用于训练人工智能模型。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
     },
     {
       "num": 6,
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "link": "https://www.qbitai.com/2026/12/518027.html",
-      "summary": "随着“人工智能+”行动的深入推进，人工智能与科学技术的融合不断深化。从数理化、天地生等基础学科，到高端科学仪器与复杂实验，AI正在逐步进入科学研究的核心环节，推动科研范式发生深刻变化。",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "link": "https://www.qbitai.com/2026/12/518393.html",
+      "summary": "视频链接：https://mp.weixin.qq.com/s/84zo6zSi-7wKJto2d-6YCQ 既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。万一哪一步出了岔子，要能自己发现、自己纠正，再接着往下干。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 7,
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-      "link": "https://www.qbitai.com/2026/12/518022.html",
-      "summary": "就在刚刚，论文被引超10万次的普林斯顿大学助理教授刘壮（Zhuang Liu），把自己过去10年积累的AI论文写作经验，一股脑儿开源了。咱去扒拉了一圈，发现刘老师管得是真细啊！从论文怎么讲故事、实验怎么做，到柱状图能不能有圆角，甚至连AI写出来的破折号，都没逃过他的眼睛。",
+      "title": "另一名人工智能员工因对前沿发展速度的担忧而离开谷歌",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "Google DeepMind的可解释性研究员Neel Nanda因对人工智能的快速发展感到担忧而辞职，呼吁政府进行干预，以减缓尖端人工智能的发展速度，因为现有的安全机制……",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 8,
+      "title": "OpenAI 认为“困惑度”有助于为人工智能设定速度上限——研究人员发现了一些盲点",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但这并不像听起来那么简单。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 9,
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "link": "https://www.qbitai.com/2026/12/518337.html",
+      "summary": "由vLLM社区、昇腾社区、全球计算联盟（GCC）联合主办的vLLM Meetup·上海站在此举办，以“聚焦大模型高性能推理的技术与创新”为主题，一场现场实操与六场主题分享依次展开，回应着开发者对推理性能、算力利用与场景适配的共同关切。vLLM是当下大模型推理与服务领域最受关注的开源项目之一。本次Meetup由三方联合主办：vLLM社区带来项目本身的技术积累，昇腾社区贡献软硬件协同的工程实践，全球计算联盟（GCC）则连接起更广泛的产业力量。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 10,
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "link": "https://www.qbitai.com/2026/12/518311.html",
+      "summary": "近日，清华大学团队联合正行创新（Striding AI）、Sharpa、腾讯 Robotics X 等 20 余家海内外产学研机构正式开源行业首个面向具身操作智能体（Robot-Use Agent, RUA）的全实时动态操作评测基准 RUABench。该基准重点检验时间约束对智能体操作能力的影响，共构建 73 个动态任务配置，横跨三大场景及四类机器人本体，推动行业评测更加贴近真实作业需求。RUABench 通过全实时仿真机制与低门槛底座，为研究者与开发者提供了可复现的动态评测环境。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
+      "title": "英伟达丑闻促使国会严厉打击芯片出口",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "在Nvidia发生大规模安全丑闻后，国会已向唐纳德·特朗普总统提交了三项芯片出口管制法案，该丑闻在今年最后几周让立法者们团结起来。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "📋 政策与监管"
+    },
+    {
+      "num": 12,
+      "title": "蒂莫西·查拉梅在《周六夜现场》的压轴表演中呼吁建立人工智能监管机制",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "summary": "蒂莫西·查拉梅（Timothée Chalamet）在第四次主持《周六夜现场》（Saturday Night Live）时，以一句脏话和一个对人工智能行业的呼吁结束了节目。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "📋 政策与监管"
     }
   ]
 }
