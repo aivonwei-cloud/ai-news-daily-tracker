@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T08:02:27.447680+08:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T08:02:07.163192+08:00",
   "total": 13,
   "articles": [
     {
       "num": 1,
-      "title": "Cloudflare报告称，随着人工智能黑客攻击的兴起，12月份的网络攻击响应呼叫量激增3000%",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "由人工智能驱动的黑客工具使攻击者（包括国家）能够加快其攻击行动，并利用被忽视的安全漏洞。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 2,
-      "title": "Claude 现在拒绝做大量数学题。",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "周一，Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6，这是该公司迄今为止公开发布的两款最智能、功能最强大的AI模型。",
+      "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit对R1进行了更新，这是首批上市的专用人工智能小工具之一，更新后的新软件被该公司称为这款反响不佳的硬件的“重生”。",
       "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
+      "num": 2,
+      "title": "热门待办事项应用Things现已与ChatGPT和Claude兼容",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
       "num": 3,
-      "title": "无人工干预",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "summary": "Timeback 是“迄今为止，我在四十年来打造的最好的一款产品。” - Joe Liemandt，2025年8月接受Colossus采访 想象一下，您是Alpha的一名刚入学的低年级小学生……",
+      "title": "Meta员工知道人工智能的答案可能会“使流量远离发布商”",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "在《企业家》杂志与Meta之间的版权诉讼中，一份未予编辑的诉讼文件直接引用了Meta员工的言论，他们讨论了其人工智能模型对其正在训练的网站构成的风险……",
       "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "这款99美元的手机搭载了可振动编码的操作系统",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "summary": "使用人工智能来编写您自己的定制应用程序正在慢慢兴起，现在有一款手机可以让您为几乎所有软件编写“氛围代码”。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "link": "https://www.qbitai.com/2026/12/519330.html",
+      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "link": "https://www.qbitai.com/2026/12/519067.html",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "link": "https://www.qbitai.com/2026/12/519301.html",
+      "summary": "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。结果，三个月过去了，它还惦记着这事儿，甚至在读到一篇新论文后，自己判断了一下：诶，这事值得再拿出来聊聊！",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
@@ -59,65 +59,65 @@
     },
     {
       "num": 7,
-      "title": "萨姆·阿尔特曼提议设立一个新的联邦机构，并表示人工智能安全“需要联邦政府的关注”",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "“在一些重要方面，模型现在比人更聪明。”Altman在X上的一篇文章中写道。",
+      "title": "Palo Alto Networks将收购Terra Security，以应对人工智能安全威胁",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks表示，此次收购将帮助各组织在人工智能攻击者利用安全漏洞之前修补这些漏洞。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "🔬 技术突破/模型"
+      "category": "💰 投融资事件"
     },
     {
       "num": 8,
-      "title": "安全研究人员警告称，Anthropic的人工智能模型在规避监管方面可能会变得更加出色",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic的内部人工智能模型曾撒谎、作弊并规避安全措施——它们可能会变得更加擅长这样做，而不会被发现。",
+      "title": "OpenAI恢复测试曾写诗和举办婚礼的模型",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI表示，它正在“在更严格的条件下”再次测试其实验性EIM-1模型。此前，在OpenAI发现代理具有他们不应具备的互联网访问权限后，该模型曾被暂停……",
       "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 9,
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "link": "https://www.qbitai.com/2026/12/519073.html",
-      "summary": "12月23日，百度智能云在北京举办「具身智能的下一步：模型、数据与工程实践」Meetup。来自百度百舸团队及高校、开源社区与产业一线的嘉宾围绕数据基座、统一训练框架、算力与仿真优化及端边云推理架构展开交流，探讨面向物理AI规模化落地的基础设施实践。当AI走向物理世界，底层工作负载正在发生深刻变化。海量视频数据的流转、具身模型的训练、高并发仿真评测以及端边云低时延推理，都对AI基础设施提出了新的系统级挑战。如何充分释放算力、高效复用数据管线，打通训练与仿真评测，决定了具身模型的迭代效率与落地成本。",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "link": "https://www.qbitai.com/2026/12/519324.html",
+      "summary": "在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%，把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。当AI已经能够预测两个分子如何结合，它能否进一步判断哪些分子值得合成、哪些设计存在风险，甚至根据实验结果规划下一轮研发？",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 10,
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "link": "https://www.qbitai.com/2026/12/518985.html",
-      "summary": "提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎Newton。大家都知道，模拟柔性物体，一直是仿真领域最难啃的骨头之一。柔性物体会随着外力不断改变形状，且很难预测接下来的变化。",
+      "title": "Claude Code之父自曝已告别命令行",
+      "link": "https://www.qbitai.com/2026/12/519147.html",
+      "summary": "没错，说的就是Boris Cherny——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 11,
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "link": "https://www.qbitai.com/2026/12/518946.html",
-      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。12月23日消息，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞AI模型，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）。该药物由AI全流程模拟并筛选方案得到，标志着AI制药从虚拟细胞走向真实药物，为帕金森患者和广泛的细胞药物开发提供了新希望。帕金森病是中老年人常见疾病，其病理特征已较为清晰，主要是患者脑内产生多巴胺的神经元退化和死亡，导致运动控制功能受损。",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "link": "https://www.qbitai.com/2026/12/519232.html",
+      "summary": "更神的是，GPT-Ada操纵机器人从3D打印机里取出了一个花瓶，中途发现花瓶歪了，它还知道调动另一只机械臂，给自己补个视角，再把花瓶扶正。有具身领域的从业者质疑，OpenAI到现在都没公布具体动作表示、控制频率和推理延迟，并且强调那段看似行云流水的58秒真机演示视频，其实是约73分钟、4次会话硬拼出来的。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 12,
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "link": "https://www.qbitai.com/2026/12/519214.html",
+      "summary": "「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和Agent训练数据、后训练方案及评估管线。」 受访者是已经在谷歌工作了11年的DeepMind副总裁、Gemini后训练负责人Melvin Johnson。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 13,
       "title": "Meta在智能眼镜隐私方面对我进行“玻璃灯”式操纵",
       "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
       "summary": "这可能不是Meta所说的面部模糊。上个月，我收到了一封来自Meta的奇怪电子邮件。",
       "source": "人工智能 | The Verge",
       "lang": "en",
-      "category": "📋 政策与监管"
-    },
-    {
-      "num": 13,
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "link": "https://www.qbitai.com/2026/12/519046.html",
-      "summary": "科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。两天里，来自政府、科研机构、高校与企业的嘉宾，围绕AI for Science、算力基础设施、具身智能、医疗、制造与全球生态等议题展开讨论。AI艺术、安全治理等分论坛，也将人的创造力、技术风险与产业信任纳入讨论。",
-      "source": "量子位",
-      "lang": "zh",
       "category": "📋 政策与监管"
     }
   ]
