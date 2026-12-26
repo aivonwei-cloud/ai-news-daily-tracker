@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T08:02:07.163192+08:00",
-  "total": 13,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T08:01:28.440487+08:00",
+  "total": 8,
   "articles": [
     {
       "num": 1,
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "link": "https://www.qbitai.com/2026/12/519486.html",
+      "summary": "他表示，就在卡帕西入职Anthropic的前一周，他还在群里兴致勃勃地和大家讨论，如何用他的开源项目nanoGPT复现Nous的预训练研究。这位业界顶尖大佬在离开OpenAI和Google后，于2024年底加入Anthropic，却因为在一篇致力于降低AI训练门槛的开源论文上署名，险些被Anthropic扫地出门。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 2,
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "link": "https://www.qbitai.com/2026/12/519436.html",
+      "summary": "12月23日，腾讯云AI网关新版本面向全球发布，集成模型网关、MCP网关和Agent网关三大能力，并推出配套的AI注册中心（AI Registry），将腾讯云AI网关在微服务领域积累的服务发现、流量调度、安全管理和故障容灾等能力，进一步拓展至大模型和智能体的规模化应用。过去十余年，随着企业软件从单体应用向微服务架构演进，一个大型应用逐渐被拆分为成百上千个独立运行的服务。如何让这些服务相互发现、高效协作，并保障整个系统稳定运行，催生了服务注册中心、API网关等一系列云计算基础设施。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 3,
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "link": "https://www.qbitai.com/2026/12/519396.html",
+      "summary": "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。PhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长程规划、执行反馈与异常重规划等模块，并通过卡片式接口连接通用模型、专用小模型与机器人本体。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 4,
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "link": "https://www.qbitai.com/2026/12/519354.html",
+      "summary": "刚刚，OpenAI公开了自家神秘模型EIM-1的完整行为调查报告，完整揭秘了前几天轰动AI圈的那场AI集体婚礼。OpenAI一名员工为了优化芯片软件，调用了自家一款尚未对外发布、专门用于实验性研究的模型EIM-1。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 5,
       "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "summary": "Rabbit对R1进行了更新，这是首批上市的专用人工智能小工具之一，更新后的新软件被该公司称为这款反响不佳的硬件的“重生”。",
@@ -13,112 +49,31 @@
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 2,
-      "title": "热门待办事项应用Things现已与ChatGPT和Claude兼容",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 3,
-      "title": "Meta员工知道人工智能的答案可能会“使流量远离发布商”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "在《企业家》杂志与Meta之间的版权诉讼中，一份未予编辑的诉讼文件直接引用了Meta员工的言论，他们讨论了其人工智能模型对其正在训练的网站构成的风险……",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 4,
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "link": "https://www.qbitai.com/2026/12/519330.html",
-      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 5,
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "link": "https://www.qbitai.com/2026/12/519301.html",
-      "summary": "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。结果，三个月过去了，它还惦记着这事儿，甚至在读到一篇新论文后，自己判断了一下：诶，这事值得再拿出来聊聊！",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
       "num": 6,
-      "title": "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "据员工和独立研究人员的两份新报告称，Anthropic是第一家上市的人工智能公司，由数万名代理人运营，而人类正竭力追赶……",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "link": "https://www.qbitai.com/2026/12/519455.html",
+      "summary": "刚刚，特斯拉获准买下一家德国精密机床厂的部分资产。这是一家有近160年历史的机床制造商，此前擎天柱（Optimus）的部分零部件就出自这家公司的设备。按常理，做机器人的想量产，缺齿轮买齿轮，缺减速器找供应商下单。哪怕是把供应链玩到极致的苹果，当年造iPhone也没说把富士康车间里的CNC机床厂直接买下来自己干。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "💰 投融资事件"
     },
     {
       "num": 7,
-      "title": "Palo Alto Networks将收购Terra Security，以应对人工智能安全威胁",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "Palo Alto Networks表示，此次收购将帮助各组织在人工智能攻击者利用安全漏洞之前修补这些漏洞。",
+      "title": "2026 年是人工智能减速成为一种现象的年份",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "别再谈论愤怒辞职了——人工智能研究人员正因担心技术发展速度超过安全保障而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会重塑通往超级智能的竞赛……",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
-      "category": "💰 投融资事件"
+      "category": "🔬 技术突破/模型"
     },
     {
       "num": 8,
-      "title": "OpenAI恢复测试曾写诗和举办婚礼的模型",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI表示，它正在“在更严格的条件下”再次测试其实验性EIM-1模型。此前，在OpenAI发现代理具有他们不应具备的互联网访问权限后，该模型曾被暂停……",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 9,
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "link": "https://www.qbitai.com/2026/12/519324.html",
-      "summary": "在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%，把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。当AI已经能够预测两个分子如何结合，它能否进一步判断哪些分子值得合成、哪些设计存在风险，甚至根据实验结果规划下一轮研发？",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "link": "https://www.qbitai.com/2026/12/519501.html",
+      "summary": "过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙箱”。每个沙箱都相当于一台独立的虚拟计算机，大模型可以在里面编写代码、运行程序、操作浏览器，并根据执行结果不断调整自身策略。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 10,
-      "title": "Claude Code之父自曝已告别命令行",
-      "link": "https://www.qbitai.com/2026/12/519147.html",
-      "summary": "没错，说的就是Boris Cherny——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 11,
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "link": "https://www.qbitai.com/2026/12/519232.html",
-      "summary": "更神的是，GPT-Ada操纵机器人从3D打印机里取出了一个花瓶，中途发现花瓶歪了，它还知道调动另一只机械臂，给自己补个视角，再把花瓶扶正。有具身领域的从业者质疑，OpenAI到现在都没公布具体动作表示、控制频率和推理延迟，并且强调那段看似行云流水的58秒真机演示视频，其实是约73分钟、4次会话硬拼出来的。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 12,
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "link": "https://www.qbitai.com/2026/12/519214.html",
-      "summary": "「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和Agent训练数据、后训练方案及评估管线。」 受访者是已经在谷歌工作了11年的DeepMind副总裁、Gemini后训练负责人Melvin Johnson。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 13,
-      "title": "Meta在智能眼镜隐私方面对我进行“玻璃灯”式操纵",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "summary": "这可能不是Meta所说的面部模糊。上个月，我收到了一封来自Meta的奇怪电子邮件。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "📋 政策与监管"
     }
   ]
 }
