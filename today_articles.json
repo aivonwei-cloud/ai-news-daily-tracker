@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T08:01:28.440487+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T08:01:02.230024+08:00",
   "total": 8,
   "articles": [
     {
       "num": 1,
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "link": "https://www.qbitai.com/2026/12/519486.html",
-      "summary": "他表示，就在卡帕西入职Anthropic的前一周，他还在群里兴致勃勃地和大家讨论，如何用他的开源项目nanoGPT复现Nous的预训练研究。这位业界顶尖大佬在离开OpenAI和Google后，于2024年底加入Anthropic，却因为在一篇致力于降低AI训练门槛的开源论文上署名，险些被Anthropic扫地出门。",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "link": "https://www.qbitai.com/2026/12/519664.html",
+      "summary": "在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因果，必须逐一核对参数、返回值与后续数据的流向。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "link": "https://www.qbitai.com/2026/12/519436.html",
-      "summary": "12月23日，腾讯云AI网关新版本面向全球发布，集成模型网关、MCP网关和Agent网关三大能力，并推出配套的AI注册中心（AI Registry），将腾讯云AI网关在微服务领域积累的服务发现、流量调度、安全管理和故障容灾等能力，进一步拓展至大模型和智能体的规模化应用。过去十余年，随着企业软件从单体应用向微服务架构演进，一个大型应用逐渐被拆分为成百上千个独立运行的服务。如何让这些服务相互发现、高效协作，并保障整个系统稳定运行，催生了服务注册中心、API网关等一系列云计算基础设施。",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "summary": "2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。做出这个预测的，是北坡的CEO颜航。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的产业导师，2022年获得国内自然语言处理领域最高奖项「钱伟长中文信息处理科学技术奖一等奖」。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "link": "https://www.qbitai.com/2026/12/519396.html",
-      "summary": "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。PhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长程规划、执行反馈与异常重规划等模块，并通过卡片式接口连接通用模型、专用小模型与机器人本体。",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "summary": "圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "link": "https://www.qbitai.com/2026/12/519354.html",
-      "summary": "刚刚，OpenAI公开了自家神秘模型EIM-1的完整行为调查报告，完整揭秘了前几天轰动AI圈的那场AI集体婚礼。OpenAI一名员工为了优化芯片软件，调用了自家一款尚未对外发布、专门用于实验性研究的模型EIM-1。",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/519504.html",
+      "summary": "今年8月，红杉资本专门以「Own Your Intelligence」（拥有自己的智能）为主题办了一场活动。合伙人Sonya Huang在开场演讲中直接抛出一句狠话： “模型权重不属于你，产品也就不真正属于你。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit对R1进行了更新，这是首批上市的专用人工智能小工具之一，更新后的新软件被该公司称为这款反响不佳的硬件的“重生”。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 6,
-      "title": "罕见，马斯克刚收购了一家德国公司",
-      "link": "https://www.qbitai.com/2026/12/519455.html",
-      "summary": "刚刚，特斯拉获准买下一家德国精密机床厂的部分资产。这是一家有近160年历史的机床制造商，此前擎天柱（Optimus）的部分零部件就出自这家公司的设备。按常理，做机器人的想量产，缺齿轮买齿轮，缺减速器找供应商下单。哪怕是把供应链玩到极致的苹果，当年造iPhone也没说把富士康车间里的CNC机床厂直接买下来自己干。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "💰 投融资事件"
-    },
-    {
-      "num": 7,
-      "title": "2026 年是人工智能减速成为一种现象的年份",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "别再谈论愤怒辞职了——人工智能研究人员正因担心技术发展速度超过安全保障而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会重塑通往超级智能的竞赛……",
+      "title": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "一项新研究表明，虽然人工智能聊天机器人可以在首次被问及时提供可靠的医疗建议，但它们往往会在用户提出异议时放弃这些建议。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 8,
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "link": "https://www.qbitai.com/2026/12/519501.html",
-      "summary": "过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙箱”。每个沙箱都相当于一台独立的虚拟计算机，大模型可以在里面编写代码、运行程序、操作浏览器，并根据执行结果不断调整自身策略。",
+      "num": 6,
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "summary": "结果发现，Claude悄无声息地移除了数据中的完整蛋白质序列，全程没有告知研究人员，就这么擅作主张！！更热闹的是呢，这帖子还炸出了一大批有过类似遭遇的网友，大家纷纷开始晒出自己的被Claude「怒创」经历。",
       "source": "量子位",
       "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 7,
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "link": "https://www.qbitai.com/2026/12/519541.html",
+      "summary": "模型可以将多帧视频画面放在一起编码，相比逐帧单独处理，这种压缩方式消耗的Token更少，让视频分析更快、成本更低。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 8,
+      "title": "2026 年是“AI 减速”成为热门话题的一年",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "别再谈论愤怒辞职了——人工智能研究人员正因担心技术发展速度超过安全保障而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会重塑通往超级智能的竞赛……",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
       "category": "🔬 技术突破/模型"
     }
   ]
