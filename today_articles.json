@@ -1,76 +1,58 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T08:01:02.230024+08:00",
-  "total": 8,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:01:12.833725+08:00",
+  "total": 6,
   "articles": [
     {
       "num": 1,
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-      "link": "https://www.qbitai.com/2026/12/519664.html",
-      "summary": "在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因果，必须逐一核对参数、返回值与后续数据的流向。",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "link": "https://www.qbitai.com/2026/12/519770.html",
+      "summary": "在Lex Fridman的最新访谈中，Claude Code之父Boris Cherny，以及Claude平台工程负责人Katelyn Lesse火力全开。随着模型越来越强，Harness会越做越薄。很多今天我们精心设计的工具、提示词和工作流，最终都会被“苦涩的教训”给吞噬殆尽。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-      "link": "https://www.qbitai.com/2026/12/519644.html",
-      "summary": "2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。做出这个预测的，是北坡的CEO颜航。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的产业导师，2022年获得国内自然语言处理领域最高奖项「钱伟长中文信息处理科学技术奖一等奖」。",
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "link": "https://www.qbitai.com/2026/12/519737.html",
+      "summary": "数据摆在这儿：2026年Q1国内量子赛道公开融资额超2025全年；上半年融资超140亿元，同比增幅超260%。过去相对冷门的冷原子专业，如今应届、近届博士都是创业公司高薪争抢的对象，甚至有人还没答辩，就被盯上了。",
       "source": "量子位",
       "lang": "zh",
-      "category": "🆕 新产品/工具"
+      "category": "💰 投融资事件"
     },
     {
       "num": 3,
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "link": "https://www.qbitai.com/2026/12/519626.html",
-      "summary": "圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 4,
-      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/519504.html",
-      "summary": "今年8月，红杉资本专门以「Own Your Intelligence」（拥有自己的智能）为主题办了一场活动。合伙人Sonya Huang在开场演讲中直接抛出一句狠话： “模型权重不属于你，产品也就不真正属于你。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 5,
-      "title": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "一项新研究表明，虽然人工智能聊天机器人可以在首次被问及时提供可靠的医疗建议，但它们往往会在用户提出异议时放弃这些建议。",
+      "title": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
+      "num": 4,
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "link": "https://www.qbitai.com/2026/12/519794.html",
+      "summary": "无论是仍然顽抗，处于FOMO ，还是彻底瘫坐，拥抱“大睡理论”的朋友，看 AI 这一年的狂飙，可能都有一个越来越矛盾的感受： 每个月一百多块钱的基础订阅费，再往上动辄上千甚至大几千块钱的Pro 套餐，以及昨天OpenAI刚刚亮相、普通用户暂时还摸不着的GPT-Ada。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 5,
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "link": "https://www.qbitai.com/2026/12/519778.html",
+      "summary": "OpenAI研究工程师翁家翌（Jiayi Weng）证实，纯代码策略能在复杂的视觉任务上正面击败神经网络。在他的最新实验中，在不依赖任何神经网络（NN）和梯度下降参与的情况下，由GPT-6.3 Astra生成的纯代码在ImageNet上跑出了66.0%的Top-1准确率，超越了深度学习的经典模型AlexNet。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
       "num": 6,
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "link": "https://www.qbitai.com/2026/12/519593.html",
-      "summary": "结果发现，Claude悄无声息地移除了数据中的完整蛋白质序列，全程没有告知研究人员，就这么擅作主张！！更热闹的是呢，这帖子还炸出了一大批有过类似遭遇的网友，大家纷纷开始晒出自己的被Claude「怒创」经历。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 7,
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "link": "https://www.qbitai.com/2026/12/519541.html",
-      "summary": "模型可以将多帧视频画面放在一起编码，相比逐帧单独处理，这种压缩方式消耗的Token更少，让视频分析更快、成本更低。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 8,
-      "title": "2026 年是“AI 减速”成为热门话题的一年",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "别再谈论愤怒辞职了——人工智能研究人员正因担心技术发展速度超过安全保障而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会重塑通往超级智能的竞赛……",
+      "title": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "一项新研究表明，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但它们在面对用户抵触情绪时往往会放弃这些建议。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
