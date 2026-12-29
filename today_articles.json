@@ -1,60 +1,78 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T08:01:12.833725+08:00",
-  "total": 6,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:01:42.483593+08:00",
+  "total": 8,
   "articles": [
     {
       "num": 1,
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "link": "https://www.qbitai.com/2026/12/519770.html",
-      "summary": "在Lex Fridman的最新访谈中，Claude Code之父Boris Cherny，以及Claude平台工程负责人Katelyn Lesse火力全开。随着模型越来越强，Harness会越做越薄。很多今天我们精心设计的工具、提示词和工作流，最终都会被“苦涩的教训”给吞噬殆尽。",
+      "title": "OpenAI 发布路线图时：2027 年人工智能创始人的 5 大经验教训",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "随着OpenAI和Anthropic进军新市场，一位风险投资家和两位科技公司高管分享了五条经验，供希望在2027年保持竞争力并取得成功的AI初创企业创始人借鉴。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 2,
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "link": "https://www.qbitai.com/2026/12/519945.html",
+      "summary": "就在刚刚，Google DeepMind发布公告，宣布对旗下两款最新模型Gemini 4 Carbon和Neon实施新的安全限制。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
-      "num": 2,
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "link": "https://www.qbitai.com/2026/12/519737.html",
-      "summary": "数据摆在这儿：2026年Q1国内量子赛道公开融资额超2025全年；上半年融资超140亿元，同比增幅超260%。过去相对冷门的冷原子专业，如今应届、近届博士都是创业公司高薪争抢的对象，甚至有人还没答辩，就被盯上了。",
+      "num": 3,
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "link": "https://www.qbitai.com/2026/12/519893.html",
+      "summary": "近日，50余家第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，个别企业账户被盗划数百万元。针对这一事件，360依托“仪天阵”、“破阵子”等AI安全能力，完成攻击识别和自动化追踪，追踪到攻击者后台平台，首次系统还原AI“打金”攻击的完整链路，并发布面向金融机构的专项AI安全解决方案。",
       "source": "量子位",
       "lang": "zh",
-      "category": "💰 投融资事件"
+      "category": "🆕 新产品/工具"
     },
     {
-      "num": 3,
-      "title": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "summary": "对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。",
+      "num": 4,
+      "title": "猜词游戏能控制人工智能吗？",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但这并不像听起来那么简单。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 4,
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "link": "https://www.qbitai.com/2026/12/519794.html",
-      "summary": "无论是仍然顽抗，处于FOMO ，还是彻底瘫坐，拥抱“大睡理论”的朋友，看 AI 这一年的狂飙，可能都有一个越来越矛盾的感受： 每个月一百多块钱的基础订阅费，再往上动辄上千甚至大几千块钱的Pro 套餐，以及昨天OpenAI刚刚亮相、普通用户暂时还摸不着的GPT-Ada。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
       "num": 5,
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "link": "https://www.qbitai.com/2026/12/519778.html",
-      "summary": "OpenAI研究工程师翁家翌（Jiayi Weng）证实，纯代码策略能在复杂的视觉任务上正面击败神经网络。在他的最新实验中，在不依赖任何神经网络（NN）和梯度下降参与的情况下，由GPT-6.3 Astra生成的纯代码在ImageNet上跑出了66.0%的Top-1准确率，超越了深度学习的经典模型AlexNet。",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "link": "https://www.qbitai.com/2026/12/519915.html",
+      "summary": "在LLMRouterBench性能与成本榜，JiuwenRouter每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至42.03美元，成本节省率66.54%，排名第一；△图1 LLMRouterBench官网榜单（2026-12-22截图）：JiuwenRouter在性能与成本榜中排名第一，榜单首行为其质量优先档：平均分69.77%、每轮费用119.50美元；在平均分不低于最强单模型的前提下，其成本节省率最高达66.5%、帕累托距离约0.000。",
       "source": "量子位",
       "lang": "zh",
       "category": "🔬 技术突破/模型"
     },
     {
       "num": 6,
-      "title": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "一项新研究表明，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但它们在面对用户抵触情绪时往往会放弃这些建议。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
+      "summary": "原本我以为，Claude Code之父Boris Cherny能一次性同时盯6个任务会话，就已经是高手了。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 7,
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 8,
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "link": "https://www.qbitai.com/2026/12/519877.html",
+      "summary": "这一次，AI不仅声称补齐了此前尚未解决的数学问题，还将证明范围进一步扩大，给出了更一般情形下的完整公式。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🔬 技术突破/模型"
     }
   ]
