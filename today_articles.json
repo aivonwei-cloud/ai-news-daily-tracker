@@ -1,38 +1,101 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T08:01:42.483593+08:00",
-  "total": 8,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:02:10.482512+08:00",
+  "total": 12,
   "articles": [
     {
       "num": 1,
-      "title": "OpenAI 发布路线图时：2027 年人工智能创始人的 5 大经验教训",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "summary": "随着OpenAI和Anthropic进军新市场，一位风险投资家和两位科技公司高管分享了五条经验，供希望在2027年保持竞争力并取得成功的AI初创企业创始人借鉴。",
+      "title": "我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "以下是我们最喜爱的一些文章，涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "link": "https://www.qbitai.com/2026/12/519945.html",
-      "summary": "就在刚刚，Google DeepMind发布公告，宣布对旗下两款最新模型Gemini 4 Carbon和Neon实施新的安全限制。",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "Anthropic移除了Claude的静默扫描设备功能",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "在有关检查功能的负面报道引发强烈反弹后，Anthropic已从Claude桌面版应用中删除了一个侵入性模块，该模块曾被用于在用户不知情的情况下收集有关某些用户设备的信息……",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-      "link": "https://www.qbitai.com/2026/12/519893.html",
-      "summary": "近日，50余家第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，个别企业账户被盗划数百万元。针对这一事件，360依托“仪天阵”、“破阵子”等AI安全能力，完成攻击识别和自动化追踪，追踪到攻击者后台平台，首次系统还原AI“打金”攻击的完整链路，并发布面向金融机构的专项AI安全解决方案。",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "link": "https://www.qbitai.com/2026/12/520025.html",
+      "summary": "今天，专注视频生成基础模型的创业公司Sand.ai正式开源旗下旗舰视频生成模型MAGI-2，向全球开发者开放基础模型权重及推理代码。一个月前（11月25日），Sand.ai正式发布MAGI-2，集全模态参考、原生音画同步生成以及精准的多镜头调度于一身。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "猜词游戏能控制人工智能吗？",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "link": "https://www.qbitai.com/2026/12/520014.html",
+      "summary": "翻了下官方文档才发现，如果账号有默认云端环境（Default environment），连代码仓库都不用选。因为早在今年5月，只要咱们的Mac开着、连着网、运行着Codex，其实就可以在手机上远程操控Codex了。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 5,
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "link": "https://www.qbitai.com/2026/12/519999.html",
+      "summary": "然而，RoboScience机器科学（下称“机器科学”）希望机器人能够活过来，能听懂指挥，更重要的是，能学会人教给它的东西。现在，用户拿起手边的SO ARM，只需点击几下鼠标，就可以将它接入Dodopod咚咚包平台，解锁一系列有趣的玩法。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🆕 新产品/工具"
+    },
+    {
+      "num": 6,
+      "title": "自2023年以来，英伟达对初创企业下注的最大赌注，从人工智能实验室到机器人",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "在过去几年里，英伟达利用其不断膨胀的财富投资了100多家人工智能初创公司。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "💰 投融资事件"
+    },
+    {
+      "num": 7,
+      "title": "2027年，使用人工智能的成本将降低，而构建人工智能的成本将更高",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "人工智能投资者和创始人预测，到2027年，智能将变得更加廉价，基础设施将得到整合，前沿实验室的定价权将受到压力，这将重塑人工智能公司的竞争方式以及投资者的投资方向……",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "lang": "en",
+      "category": "💰 投融资事件"
+    },
+    {
+      "num": 8,
+      "title": "Niels Provos谈bcrypt、蜜罐、AI代理以及想象事情如何出错",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "2026年4月，Anthropic宣布其Mythos模型在以安全为重点的开源操作系统OpenBSD中发现了一个严重漏洞。",
+      "source": "GitHub 博客",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 9,
+      "title": "PlayStation 已经使用您的个人数据训练人工智能数月之久",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "索尼可能在过去几个月里一直在使用从PlayStation账户自动收集的个人数据来训练其人工智能系统，尽管上周才告知用户这一变化。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 10,
+      "title": "Claude 的办公套件是朝着工作场所“懒惰化”迈出的合乎逻辑的一步",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "通过提示完成您的下一个PowerPoint。| 图片：Anthropic / The Verge Claude 版的 Google Docs 非常合理。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
+      "title": "猜词游戏能否让人工智能保持在可控范围内？",
       "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "summary": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但这并不像听起来那么简单。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
@@ -40,40 +103,13 @@
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 5,
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "link": "https://www.qbitai.com/2026/12/519915.html",
-      "summary": "在LLMRouterBench性能与成本榜，JiuwenRouter每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至42.03美元，成本节省率66.54%，排名第一；△图1 LLMRouterBench官网榜单（2026-12-22截图）：JiuwenRouter在性能与成本榜中排名第一，榜单首行为其质量优先档：平均分69.77%、每轮费用119.50美元；在平均分不低于最强单模型的前提下，其成本节省率最高达66.5%、帕累托距离约0.000。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 6,
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "link": "https://www.qbitai.com/2026/12/519897.html",
-      "summary": "原本我以为，Claude Code之父Boris Cherny能一次性同时盯6个任务会话，就已经是高手了。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 7,
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "link": "https://www.qbitai.com/2026/12/519889.html",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 8,
-      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-      "link": "https://www.qbitai.com/2026/12/519877.html",
-      "summary": "这一次，AI不仅声称补齐了此前尚未解决的数学问题，还将证明范围进一步扩大，给出了更一般情形下的完整公式。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
+      "num": 12,
+      "title": "美国国会对大型科技公司宏大计划的指南",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "在2026年中期选举中，民主党人在科技巨头和人工智能监管问题上大放厥词。1月3日，他们将有机会将这些计划付诸实施。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
+      "category": "📋 政策与监管"
     }
   ]
 }
