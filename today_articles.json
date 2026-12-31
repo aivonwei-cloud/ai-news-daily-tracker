@@ -1,113 +1,122 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T08:02:10.482512+08:00",
-  "total": 12,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:02:03.363331+08:00",
+  "total": 13,
   "articles": [
     {
       "num": 1,
-      "title": "我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "summary": "以下是我们最喜爱的一些文章，涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+      "source": "AI | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "Anthropic移除了Claude的静默扫描设备功能",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "在有关检查功能的负面报道引发强烈反弹后，Anthropic已从Claude桌面版应用中删除了一个侵入性模块，该模块曾被用于在用户不知情的情况下收集有关某些用户设备的信息……",
-      "source": "人工智能 | The Verge",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+      "source": "AI | The Verge",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "link": "https://www.qbitai.com/2026/12/520025.html",
-      "summary": "今天，专注视频生成基础模型的创业公司Sand.ai正式开源旗下旗舰视频生成模型MAGI-2，向全球开发者开放基础模型权重及推理代码。一个月前（11月25日），Sand.ai正式发布MAGI-2，集全模态参考、原生音画同步生成以及精准的多镜头调度于一身。",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "link": "https://www.qbitai.com/2026/12/520116.html",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "link": "https://www.qbitai.com/2026/12/520014.html",
-      "summary": "翻了下官方文档才发现，如果账号有默认云端环境（Default environment），连代码仓库都不用选。因为早在今年5月，只要咱们的Mac开着、连着网、运行着Codex，其实就可以在手机上远程操控Codex了。",
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "link": "https://www.qbitai.com/2026/12/520106.html",
+      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-      "link": "https://www.qbitai.com/2026/12/519999.html",
-      "summary": "然而，RoboScience机器科学（下称“机器科学”）希望机器人能够活过来，能听懂指挥，更重要的是，能学会人教给它的东西。现在，用户拿起手边的SO ARM，只需点击几下鼠标，就可以将它接入Dodopod咚咚包平台，解锁一系列有趣的玩法。",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "link": "https://www.qbitai.com/2026/12/520099.html",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 6,
-      "title": "自2023年以来，英伟达对初创企业下注的最大赌注，从人工智能实验室到机器人",
+      "title": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "summary": "在过去几年里，英伟达利用其不断膨胀的财富投资了100多家人工智能初创公司。",
+      "summary": "在过去的几年里，英伟达利用其不断膨胀的财富投资了 100 多家人工智能初创公司。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "💰 投融资事件"
     },
     {
       "num": 7,
-      "title": "2027年，使用人工智能的成本将降低，而构建人工智能的成本将更高",
+      "title": "到 2027 年，人工智能的使用成本将变得更低，构建成本将更高",
       "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "summary": "人工智能投资者和创始人预测，到2027年，智能将变得更加廉价，基础设施将得到整合，前沿实验室的定价权将受到压力，这将重塑人工智能公司的竞争方式以及投资者的投资方向……",
+      "summary": "AI 投资者和创始人预测，到 2027 年，情报成本将会降低，基础设施整合以及前沿实验室的定价能力将面临压力，从而重塑 AI 公司的竞争方式以及投资者的布局……",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "💰 投融资事件"
     },
     {
       "num": 8,
-      "title": "Niels Provos谈bcrypt、蜜罐、AI代理以及想象事情如何出错",
-      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "summary": "2026年4月，Anthropic宣布其Mythos模型在以安全为重点的开源操作系统OpenBSD中发现了一个严重漏洞。",
-      "source": "GitHub 博客",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 9,
-      "title": "PlayStation 已经使用您的个人数据训练人工智能数月之久",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "summary": "索尼可能在过去几个月里一直在使用从PlayStation账户自动收集的个人数据来训练其人工智能系统，尽管上周才告知用户这一变化。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 10,
-      "title": "Claude 的办公套件是朝着工作场所“懒惰化”迈出的合乎逻辑的一步",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "通过提示完成您的下一个PowerPoint。| 图片：Anthropic / The Verge Claude 版的 Google Docs 非常合理。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 11,
-      "title": "猜词游戏能否让人工智能保持在可控范围内？",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但这并不像听起来那么简单。",
+      "title": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "您需要执行以下操作才能消除那些讨厌的“与 Gemini 一起写作”弹出窗口。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
+      "num": 9,
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "link": "https://www.qbitai.com/2026/12/520243.html",
+      "summary": "短短十天，GPT-6.3 Astra、Skydive、GPT-Ada接连亮相，通用大模型看着实时视频流就能指挥双臂机器人旋开药瓶、用钥匙开锁……不少押注专用小模型的具身团队坐不住了，纷纷重新审视手头的技术路线。但真机实测也很快暴露了问题。2D视频缺失深度信息，Skydive在三维空间推理上表现受限；GPT-Ada从3D打印机里取出倾斜花瓶，更是磨蹭了73分钟，中途不得不抬起另一只手腕上的摄像头，反复确认位置。",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 10,
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+      "source": "AI | The Verge",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 11,
+      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "2026 年 4 月，Anthropic 宣布其 Mythos 模型在注重安全的开源操作系统 OpenBSD 中发现了严重漏洞。",
+      "source": "GitHub 博客",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
       "num": 12,
-      "title": "美国国会对大型科技公司宏大计划的指南",
+      "title": "几个月来，PlayStation 一直在根据你的个人数据训练人工智能",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "尽管索尼上周才通知用户这一变化，但在过去几个月里，索尼可能一直在使用从 PlayStation 账户自动收集的个人数据来训练其人工智能系统。",
+      "source": "人工智能 |边缘",
+      "lang": "en",
+      "category": "🔬 技术突破/模型"
+    },
+    {
+      "num": 13,
+      "title": "国会大型科技计划指南",
       "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "summary": "在2026年中期选举中，民主党人在科技巨头和人工智能监管问题上大放厥词。1月3日，他们将有机会将这些计划付诸实施。",
-      "source": "人工智能 | The Verge",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation.Come January 3rd, they'll get a chance to put those plans into action.",
+      "source": "人工智能 |边缘",
       "lang": "en",
       "category": "📋 政策与监管"
     }
