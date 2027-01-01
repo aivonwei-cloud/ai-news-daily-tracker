@@ -1,82 +1,55 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T08:02:03.363331+08:00",
-  "total": 13,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:01:19.084820+08:00",
+  "total": 7,
   "articles": [
     {
       "num": 1,
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
-      "source": "AI | The Verge",
+      "title": "人工智能的坟场：一个不断更新的失败项目和初创公司名单",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "从苹果公司一再推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将盘点那些夭折或未达预期的AIGC项目。",
+      "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
-      "source": "AI | The Verge",
-      "lang": "en",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "link": "https://www.qbitai.com/2026/12/520277.html",
+      "summary": "但通用模型距离真正落地还有相当距离，最近具身行业其实也有不少振奋人心的成果，比如小米刚刚发布新一代具身基座模型Xiaomi-Robotics-2（以下简称XR-2）。前几天，GPT-Ada控制的双臂机器人从3D打印机里取花瓶，这段58秒的加速视频，实际耗时约73分钟；小米团队用XR-2做了同样的实验，全程仅用49秒。",
+      "source": "量子位",
+      "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 3,
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "link": "https://www.qbitai.com/2026/12/520260.html",
+      "summary": "Sand.ai 于12月19日正式开源新一代 AI 视频生成模型 MAGI-2 。威云创达（思特威全资子公司）携手Sand.ai，在模型发布当天完成 MAGI-2 在威云™全系列 AI 训推一体机上的适配。通过一体机标配的自研 AI 影视创作工具织影™，用户可在本地创作环境中直接体验前沿视频生成模型，加速 AI 技术在专业影视创作与企业内容生产场景中的应用。本次 Sand.ai 开源的 MAGI-2 基础模型支持文生视频（ T2V ）、参考生成（ R2V ）及首帧图生视频（I2V）。",
       "source": "量子位",
       "lang": "zh",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 4,
-      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "link": "https://www.qbitai.com/2026/12/520106.html",
-      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "美国联邦调查局正在调查谷歌Gemini人工智能代码泄露事件",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "据报道，联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够窃取两款近期发布的Gemini AI模型的代码。",
+      "source": "人工智能 | The Verge",
+      "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 5,
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "link": "https://www.qbitai.com/2026/12/520099.html",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 6,
-      "title": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "summary": "在过去的几年里，英伟达利用其不断膨胀的财富投资了 100 多家人工智能初创公司。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "💰 投融资事件"
-    },
-    {
-      "num": 7,
-      "title": "到 2027 年，人工智能的使用成本将变得更低，构建成本将更高",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "summary": "AI 投资者和创始人预测，到 2027 年，情报成本将会降低，基础设施整合以及前沿实验室的定价能力将面临压力，从而重塑 AI 公司的竞争方式以及投资者的布局……",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "💰 投融资事件"
-    },
-    {
-      "num": 8,
       "title": "如何让 Google 文档中的 AI 弹出窗口消失",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "summary": "您需要执行以下操作才能消除那些讨厌的“与 Gemini 一起写作”弹出窗口。",
+      "summary": "以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的方法。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 9,
+      "num": 6,
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
       "link": "https://www.qbitai.com/2026/12/520243.html",
       "summary": "短短十天，GPT-6.3 Astra、Skydive、GPT-Ada接连亮相，通用大模型看着实时视频流就能指挥双臂机器人旋开药瓶、用钥匙开锁……不少押注专用小模型的具身团队坐不住了，纷纷重新审视手头的技术路线。但真机实测也很快暴露了问题。2D视频缺失深度信息，Skydive在三维空间推理上表现受限；GPT-Ada从3D打印机里取出倾斜花瓶，更是磨蹭了73分钟，中途不得不抬起另一只手腕上的摄像头，反复确认位置。",
@@ -85,40 +58,13 @@
       "category": "🔬 技术突破/模型"
     },
     {
-      "num": 10,
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "num": 7,
+      "title": "英伟达曾资助过众多人工智能公司的蓬勃发展——如今却可能让它们陷入困境",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
-      "source": "AI | The Verge",
+      "summary": "新云公司（Neoclouds）是购买Nvidia芯片并将计算能力租赁给开发和运行人工智能模型的公司的企业，它们正准备迎接动荡的2027年。",
+      "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 11,
-      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "summary": "2026 年 4 月，Anthropic 宣布其 Mythos 模型在注重安全的开源操作系统 OpenBSD 中发现了严重漏洞。",
-      "source": "GitHub 博客",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 12,
-      "title": "几个月来，PlayStation 一直在根据你的个人数据训练人工智能",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "summary": "尽管索尼上周才通知用户这一变化，但在过去几个月里，索尼可能一直在使用从 PlayStation 账户自动收集的个人数据来训练其人工智能系统。",
-      "source": "人工智能 |边缘",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 13,
-      "title": "国会大型科技计划指南",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation.Come January 3rd, they'll get a chance to put those plans into action.",
-      "source": "人工智能 |边缘",
-      "lang": "en",
-      "category": "📋 政策与监管"
     }
   ]
 }
