@@ -1,67 +1,22 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T08:01:19.084820+08:00",
-  "total": 7,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:01:07.683310+08:00",
+  "total": 2,
   "articles": [
     {
       "num": 1,
       "title": "人工智能的坟场：一个不断更新的失败项目和初创公司名单",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "从苹果公司一再推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将盘点那些夭折或未达预期的AIGC项目。",
+      "summary": "从苹果公司一再推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将盘点那些夭折或未达预期的AI项目。",
       "source": "人工智能新闻与人工智能 | TechCrunch",
       "lang": "en",
       "category": "🆕 新产品/工具"
     },
     {
       "num": 2,
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "link": "https://www.qbitai.com/2026/12/520277.html",
-      "summary": "但通用模型距离真正落地还有相当距离，最近具身行业其实也有不少振奋人心的成果，比如小米刚刚发布新一代具身基座模型Xiaomi-Robotics-2（以下简称XR-2）。前几天，GPT-Ada控制的双臂机器人从3D打印机里取花瓶，这段58秒的加速视频，实际耗时约73分钟；小米团队用XR-2做了同样的实验，全程仅用49秒。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 3,
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "link": "https://www.qbitai.com/2026/12/520260.html",
-      "summary": "Sand.ai 于12月19日正式开源新一代 AI 视频生成模型 MAGI-2 。威云创达（思特威全资子公司）携手Sand.ai，在模型发布当天完成 MAGI-2 在威云™全系列 AI 训推一体机上的适配。通过一体机标配的自研 AI 影视创作工具织影™，用户可在本地创作环境中直接体验前沿视频生成模型，加速 AI 技术在专业影视创作与企业内容生产场景中的应用。本次 Sand.ai 开源的 MAGI-2 基础模型支持文生视频（ T2V ）、参考生成（ R2V ）及首帧图生视频（I2V）。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 4,
-      "title": "美国联邦调查局正在调查谷歌Gemini人工智能代码泄露事件",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "据报道，联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够窃取两款近期发布的Gemini AI模型的代码。",
-      "source": "人工智能 | The Verge",
-      "lang": "en",
-      "category": "🆕 新产品/工具"
-    },
-    {
-      "num": 5,
-      "title": "如何让 Google 文档中的 AI 弹出窗口消失",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "summary": "以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的方法。",
-      "source": "人工智能新闻与人工智能 | TechCrunch",
-      "lang": "en",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 6,
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "link": "https://www.qbitai.com/2026/12/520243.html",
-      "summary": "短短十天，GPT-6.3 Astra、Skydive、GPT-Ada接连亮相，通用大模型看着实时视频流就能指挥双臂机器人旋开药瓶、用钥匙开锁……不少押注专用小模型的具身团队坐不住了，纷纷重新审视手头的技术路线。但真机实测也很快暴露了问题。2D视频缺失深度信息，Skydive在三维空间推理上表现受限；GPT-Ada从3D打印机里取出倾斜花瓶，更是磨蹭了73分钟，中途不得不抬起另一只手腕上的摄像头，反复确认位置。",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "🔬 技术突破/模型"
-    },
-    {
-      "num": 7,
-      "title": "英伟达曾资助过众多人工智能公司的蓬勃发展——如今却可能让它们陷入困境",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "新云公司（Neoclouds）是购买Nvidia芯片并将计算能力租赁给开发和运行人工智能模型的公司的企业，它们正准备迎接动荡的2027年。",
+      "title": "Anthropic 表示，其“无意中”将聊天和位置数据发送给了第三方",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic表示，该公司“无意中”将Claude聊天标题和位置数据发送给了第三方欺诈防范平台Sift，长达两年多时间。",
       "source": "人工智能 | The Verge",
       "lang": "en",
       "category": "🔬 技术突破/模型"
